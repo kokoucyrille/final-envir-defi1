@@ -1,0 +1,389 @@
+canton_id,region,prefecture,pref_2010,canton,milieu,pop_2022,km2,urban_ratio,part_sensible,S_deficit,S_bati,S_inondation,S_pauvrete,IPA,rang,freq_top20,strategie
+A01001001,Maritime,Agoè-Nyivé,Grand Lomé,Agoè-Nyivé,urbain,358223.44281,42.36808,0.89063,0.49558,0.57859,0.81555,0.49558,0.08482,51.06263,,,
+A01002002,Maritime,Agoè-Nyivé,Grand Lomé,Légbassito,urbain,154480.5598,25.42461,0.67566,0.54257,0.62063,0.20323,0.54257,0.44043,48.54987,,,
+A01003003,Maritime,Agoè-Nyivé,Grand Lomé,Vakpossito,urbain,63267.95693,5.84978,1.0,0.47695,0.34359,0.57078,0.47695,0.00354,34.769,,,
+A01004004,Maritime,Agoè-Nyivé,Grand Lomé,Togblekope,urbain,179199.32092,34.35878,0.52397,0.86693,0.58204,0.47303,0.86693,0.54295,60.94013,,,
+A01005005,Maritime,Agoè-Nyivé,Grand Lomé,Zanguera,urbain,218933.12763,30.88084,0.70797,0.50441,0.76872,0.05681,0.50441,0.20813,46.13573,,,
+A01006006,Maritime,Agoè-Nyivé,Grand Lomé,Adétikopé,urbain,52840.08943,54.39825,0.25058,0.54496,0.36321,0.02212,0.54496,0.64132,38.69645,,,
+A02007007,Maritime,Avé,Avé,Kévé,rural,11043.08987,133.60998,0.01567,0.194,0.55802,0.23042,0.194,0.90318,48.87253,80.0,0.0,"Créer, conception anti-inondation"
+A02007008,Maritime,Avé,Avé,Assahoun,rural,9604.49181,81.71771,0.04763,0.2417,0.52896,0.02209,0.2417,0.90549,44.54403,130.0,0.0,"Créer, conception anti-inondation"
+A02007009,Maritime,Avé,Avé,Tovégan,rural,10887.8039,277.77455,0.0,0.2864,0.55507,0.0,0.2864,0.86485,45.22763,118.0,0.0,"Créer, conception anti-inondation"
+A02007010,Maritime,Avé,Avé,Ando,rural,9495.74483,226.646,0.0,0.28591,0.52659,0.0,0.28591,0.93966,45.57512,113.0,0.0,"Créer, conception anti-inondation"
+A02007011,Maritime,Avé,Avé,Zolo,rural,5851.74335,90.42668,0.0,0.22105,0.42582,0.0,0.22105,0.85053,38.4643,217.0,0.0,Protéger l'existant
+A02008012,Maritime,Avé,Avé,Noépé,rural,10367.57283,44.82314,0.0,0.4736,0.54488,0.0,0.4736,0.60253,43.31769,149.0,0.0,Protéger l'existant
+A02008013,Maritime,Avé,Avé,Aképé,rural,17313.85836,39.8227,0.01566,0.62981,0.55952,0.0,0.62981,0.74062,49.78952,71.0,0.0,"Créer, conception anti-inondation"
+A02008014,Maritime,Avé,Avé,Badja,rural,10048.04377,125.6803,0.0,0.25355,0.53836,0.00486,0.25355,0.83806,43.46376,145.0,0.0,"Créer, conception anti-inondation"
+A03009015,Maritime,Bas-Mono,Bas-Mono,Kpétsou,rural,13667.77534,74.58099,0.0,0.69796,0.42197,0.00816,0.69796,0.75493,46.09982,108.0,0.0,Protéger l'existant
+A03009016,Maritime,Bas-Mono,Bas-Mono,Afagnan-Gbléta,rural,31249.04298,79.2904,0.01791,0.71416,0.49629,0.0,0.71416,0.72538,48.64251,86.0,0.0,Protéger l'existant
+A03009017,Maritime,Bas-Mono,Bas-Mono,Afagnangan,rural,17676.18881,40.57564,0.0809,0.61337,0.44448,0.59168,0.61337,0.82328,58.34595,23.0,36.16,"Créer, conception anti-inondation"
+A03010018,Maritime,Bas-Mono,Bas-Mono,Attitogon,rural,28876.10416,89.66763,0.0,0.68276,0.48752,0.0,0.68276,0.73323,47.82039,91.0,0.0,Protéger l'existant
+A03010019,Maritime,Bas-Mono,Bas-Mono,Hompou,rural,7918.7057,50.91237,0.0,0.77692,0.48059,0.0,0.77692,0.71244,49.011,78.0,0.0,Protéger l'existant
+A03010020,Maritime,Bas-Mono,Bas-Mono,Agome-Glozou,rural,11154.36659,55.246,0.0,0.70736,0.38439,0.06317,0.70736,0.57113,42.2088,162.0,0.0,Protéger l'existant
+A03010021,Maritime,Bas-Mono,Bas-Mono,Agbétiko,rural,3153.96178,23.64337,0.0,0.68111,0.1922,0.0,0.68111,0.81959,37.70173,230.0,0.0,Protéger l'existant
+A04011022,Maritime,Golfe,Grand Lomé,Bè-Est,urbain,294407.96888,60.10321,0.59711,0.76822,0.86762,0.95813,0.76822,0.59514,81.13452,,,
+A04012023,Maritime,Golfe,Grand Lomé,Bè-Centre,urbain,120144.19663,17.823,0.95386,0.49379,0.80968,0.50778,0.49379,0.0,52.41856,,,
+A04013024,Maritime,Golfe,Grand Lomé,Bè-Ouest,urbain,129338.19914,22.8628,0.84763,0.66394,0.52301,1.0,0.66394,0.07513,55.70156,,,
+A04014025,Maritime,Golfe,Grand Lomé,Amoutivé,urbain,112333.12249,13.56369,0.97539,0.58981,0.87002,1.0,0.58981,0.0,66.59687,,,
+A04015026,Maritime,Golfe,Grand Lomé,Aflao-Gakli,urbain,195975.55706,19.42648,1.0,0.54055,0.54574,0.73456,0.54055,0.0,47.33183,,,
+A04016027,Maritime,Golfe,Grand Lomé,Baguida,urbain,226051.46114,38.54594,0.71598,0.69175,1.0,1.0,0.69175,0.61869,86.20883,,,
+A04017028,Maritime,Golfe,Grand Lomé,Aflao-Sagbado,urbain,429551.97679,48.9614,0.89431,0.61797,0.88309,0.44945,0.61797,0.57343,68.14084,,,
+A05018029,Maritime,Lacs,Lacs,Aného,rural,8319.61562,9.93586,0.0,0.86045,0.49043,0.93811,0.86045,0.43396,64.26765,9.0,65.6,"Créer, conception anti-inondation"
+A05018030,Maritime,Lacs,Lacs,Glidji,rural,21192.19384,32.00113,0.0,0.82497,0.6389,0.01885,0.82497,0.59884,54.40901,40.0,12.02,"Créer, conception anti-inondation"
+A05018031,Maritime,Lacs,Lacs,Canton D’Aneho,rural,7370.63174,4.90355,0.0,0.8737,0.47385,0.75826,0.8737,0.0,51.59337,56.0,21.52,Protéger l'existant
+A05019032,Maritime,Lacs,Lacs,Aklakou,rural,16023.30853,110.67722,0.0,0.79753,0.47542,0.10645,0.79753,0.80758,53.24802,46.0,3.66,"Créer, conception anti-inondation"
+A05019033,Maritime,Lacs,Lacs,Agouégan,rural,10249.34896,42.3559,0.0,0.84866,0.3949,0.0,0.84866,0.74477,47.66437,93.0,0.06,Protéger l'existant
+A05020034,Maritime,Lacs,Lacs,Agbodrafo,urbain,89404.00848,78.55761,0.33414,0.79116,0.73774,0.74396,0.79116,0.64502,73.11242,,,
+A05021035,Maritime,Lacs,Lacs,Anfoin,rural,11592.03776,16.17496,0.0,0.80589,0.32874,0.0,0.80589,0.43396,37.94653,227.0,0.0,Protéger l'existant
+A05021036,Maritime,Lacs,Lacs,Fiata,rural,21109.45052,57.68715,0.0,0.78852,0.41043,0.0,0.78852,0.66026,45.39286,116.0,0.0,Protéger l'existant
+A05021037,Maritime,Lacs,Lacs,Ganavé,rural,13326.04869,32.67648,0.0,0.82432,0.34974,0.0,0.82432,0.68843,44.24451,135.0,0.0,Protéger l'existant
+A06022038,Maritime,Vo,Vo,Vogan,rural,58675.74291,144.86176,0.03899,0.84923,0.51327,0.05266,0.84923,0.70459,52.66035,48.0,5.46,Protéger l'existant
+A06022039,Maritime,Vo,Vo,Vo-Koutimé,rural,17235.13503,42.91036,0.0,0.83971,0.31944,0.0,0.83971,0.71244,43.82063,143.0,0.0,Protéger l'existant
+A06023040,Maritime,Vo,Vo,Togoville,rural,22257.38925,68.69244,0.0,0.91491,0.39199,0.11365,0.91491,0.65056,49.26181,76.0,2.76,Protéger l'existant
+A06023041,Maritime,Vo,Vo,Anyron-Kopé,rural,8283.12179,27.42307,0.0,0.92817,0.27378,0.04313,0.92817,0.77618,45.90089,110.0,0.9,Protéger l'existant
+A06024042,Maritime,Vo,Vo,Dagbati,rural,26317.45293,160.12866,0.0,0.53897,0.54319,0.0,0.53897,0.83668,49.24056,77.0,0.0,"Créer, conception anti-inondation"
+A06024043,Maritime,Vo,Vo,Dzrékpo,rural,16098.90578,43.62175,0.0,0.74069,0.33562,0.05375,0.74069,0.62885,41.89077,169.0,0.0,Protéger l'existant
+A06024044,Maritime,Vo,Vo,Mome-Hounkpati,rural,6907.74592,36.65442,0.0,0.70621,0.31259,0.0,0.70621,0.63855,39.3987,205.0,0.0,Protéger l'existant
+A06025045,Maritime,Vo,Vo,Sévagan,rural,9634.45573,60.86794,0.0,0.83734,0.37738,0.15873,0.83734,0.58868,46.79024,99.0,0.1,Protéger l'existant
+A06025046,Maritime,Vo,Vo,Hahotoé,rural,13187.82522,46.01661,0.09482,0.63019,0.52194,0.05107,0.63019,0.72122,48.92711,79.0,0.0,"Créer, conception anti-inondation"
+A06025047,Maritime,Vo,Vo,Akoumapé,rural,16659.45446,115.11974,0.0,0.50938,0.46402,0.02605,0.50938,0.71937,43.65684,144.0,0.0,Protéger l'existant
+A07026048,Maritime,Yoto,Yoto,Tabligbo,urbain,39263.41933,59.7379,0.11319,0.48884,0.82207,0.18457,0.48884,0.67319,59.81484,,,
+A07026049,Maritime,Yoto,Yoto,Amoussimé,rural,13435.2105,47.95299,0.0,0.55075,0.59883,0.0,0.55075,0.74939,49.95609,69.0,0.0,"Créer, conception anti-inondation"
+A07026050,Maritime,Yoto,Yoto,Kouvé,rural,17162.37982,331.54713,0.0,0.24729,0.6498,0.86235,0.24729,0.91934,66.57156,4.0,81.36,"Créer, conception anti-inondation"
+A07026051,Maritime,Yoto,Yoto,Kini-Kondji,rural,6192.61005,30.12046,0.0,0.83498,0.4376,0.0,0.83498,0.7577,49.35777,74.0,0.26,Protéger l'existant
+A07027052,Maritime,Yoto,Yoto,Tchékpo,rural,16090.51955,139.37945,0.0,0.23693,0.63637,0.0,0.23693,0.9683,49.55948,73.0,0.0,"Créer, conception anti-inondation"
+A07027053,Maritime,Yoto,Yoto,Ahépé,rural,12716.5504,53.44531,0.0,0.20792,0.58739,0.01136,0.20792,0.71106,42.10214,164.0,0.0,"Créer, conception anti-inondation"
+A07027054,Maritime,Yoto,Yoto,Zafi,rural,12272.71189,161.64349,0.0,0.21142,0.57999,0.0,0.21142,0.82882,44.0046,138.0,0.0,"Créer, conception anti-inondation"
+A07028055,Maritime,Yoto,Yoto,Gboto,rural,13883.2064,78.67854,0.0,0.29091,0.60566,0.0,0.29091,0.82097,46.46403,104.0,0.0,"Créer, conception anti-inondation"
+A07028056,Maritime,Yoto,Yoto,Tométy-Kondji,rural,5378.83079,152.2761,0.0,0.40494,0.40828,0.0,0.40494,0.75632,39.55616,203.0,0.0,Protéger l'existant
+A07028057,Maritime,Yoto,Yoto,Sendome,rural,7528.84535,72.16182,0.0,0.34146,0.47828,0.0,0.34146,0.78911,41.74237,172.0,0.0,Protéger l'existant
+A07028058,Maritime,Yoto,Yoto,Essé-Godjin,rural,11335.08953,88.95197,0.0,0.51129,0.56345,0.07754,0.51129,0.8727,51.7683,52.0,0.0,"Créer, conception anti-inondation"
+A07028059,Maritime,Yoto,Yoto,Tokpli,rural,14721.14822,45.92654,0.0,0.75648,0.61786,0.20262,0.75648,0.71106,58.11743,24.0,30.52,"Créer, conception anti-inondation"
+A08029060,Maritime,Zio,Zio,Tsévié,urbain,37729.04092,97.96457,0.13747,0.32599,0.71813,0.86346,0.32599,0.73507,67.21582,,,
+A08029061,Maritime,Zio,Zio,Davié,rural,28583.88355,74.06216,0.09163,0.4246,0.3047,0.19045,0.4246,0.73923,39.27358,207.0,0.0,Protéger l'existant
+A08029062,Maritime,Zio,Zio,Gblainvié,rural,6031.6351,134.39298,0.0,0.2137,0.43212,0.0,0.2137,0.88332,39.22518,209.0,0.0,Protéger l'existant
+A08029063,Maritime,Zio,Zio,Abobo,rural,32764.20859,106.42235,0.08089,0.78926,0.7844,0.10552,0.78926,0.83206,65.91254,5.0,95.42,"Créer, conception anti-inondation"
+A08029064,Maritime,Zio,Zio,Djagblé,urbain,22871.12164,16.47073,0.63178,0.57659,0.50478,0.58037,0.57659,0.49585,53.24734,,,
+A08029065,Maritime,Zio,Zio,Kpomé,rural,11851.60549,88.67408,0.0,0.69581,0.36693,0.04655,0.69581,0.58498,41.22391,184.0,0.0,Protéger l'existant
+A08029066,Maritime,Zio,Zio,Dalavé,rural,24395.0108,92.94113,0.01721,0.59246,0.32225,0.21002,0.59246,0.71475,43.23489,152.0,0.0,Protéger l'existant
+A08029067,Maritime,Zio,Zio,Gbatopé,rural,17898.92367,202.63166,0.0,0.31983,0.24216,0.009,0.31983,0.79003,32.06377,288.0,0.0,Protéger l'existant
+A08030068,Maritime,Zio,Zio,Mission-Tové,rural,25356.39054,41.33669,0.02954,0.45899,0.42566,0.3169,0.45899,0.61269,44.79803,125.0,0.0,Protéger l'existant
+A08030069,Maritime,Zio,Zio,Kovié,rural,15884.06091,71.62105,0.0,0.37721,0.63368,0.02514,0.37721,0.87085,50.81145,61.0,0.0,"Créer, conception anti-inondation"
+A08030070,Maritime,Zio,Zio,Wli,rural,3653.75437,42.64809,0.0,0.36364,0.32778,0.0,0.36364,0.80989,36.58154,243.0,0.0,Protéger l'existant
+A08030071,Maritime,Zio,Zio,Bolou,rural,6082.77232,51.44115,0.0,0.30772,0.43388,0.0,0.30772,0.78079,39.12536,210.0,0.0,Protéger l'existant
+A08031072,Maritime,Zio,Zio,Gamé,rural,11963.09443,223.13966,0.0,0.18935,0.57467,0.0,0.18935,0.86947,44.16322,136.0,0.0,"Créer, conception anti-inondation"
+A08031073,Maritime,Zio,Zio,Agbélouvé,rural,26251.33159,467.59185,0.0,0.2723,0.73827,0.0,0.2723,0.92119,53.40044,45.0,0.0,"Créer, conception anti-inondation"
+A08032074,Maritime,Zio,Zio,Gapé-Centre,rural,19731.04395,381.66627,0.0,0.18946,0.67883,0.0,0.18946,0.89394,48.82118,81.0,0.0,"Créer, conception anti-inondation"
+A08032075,Maritime,Zio,Zio,Gapé-Kpodji,rural,1963.66925,37.80954,0.0,0.29005,0.19852,0.0,0.29005,0.86069,30.95549,295.0,0.0,Protéger l'existant
+B01032079,Plateaux,Agou,Agou,Kati,rural,2832.99753,16.839,0.0,0.26499,0.27481,0.0,0.26499,0.82097,32.7118,281.0,0.0,Protéger l'existant
+B01033076,Plateaux,Agou,Agou,Agou-Nyogbo-Agbétiko,rural,3358.04163,74.85189,0.0,0.11378,0.31021,0.0,0.11378,0.89579,32.59974,283.0,0.0,Surveiller
+B01033077,Plateaux,Agou,Agou,Agou-Akplolo,rural,1579.78392,26.47171,0.0,0.16838,0.15324,0.0,0.16838,0.75817,24.66033,343.0,0.0,Protéger l'existant
+B01033078,Plateaux,Agou,Agou,Agou-Iboé,rural,1853.28657,29.94194,0.0,0.15758,0.18648,0.0,0.15758,0.83021,27.21483,331.0,0.0,Protéger l'existant
+B01033080,Plateaux,Agou,Agou,Agou-Nyogbo-Dzidjole,rural,1579.78392,2.91788,0.0,0.00585,0.15324,0.18056,0.00585,0.50185,19.89467,356.0,0.0,Surveiller
+B01033081,Plateaux,Agou,Agou,Agou-Kébo,rural,2988.11843,14.41682,0.0,0.00884,0.28591,0.04109,0.00884,0.75078,27.45056,327.0,0.0,Surveiller
+B01033082,Plateaux,Agou,Agou,Agou-Tavié,rural,9870.58792,16.70515,0.0,0.00406,0.53465,0.26406,0.00406,0.21921,31.13267,291.0,0.0,Surveiller
+B01033083,Plateaux,Agou,Agou,Agou-Atigbé,rural,2204.34966,27.99975,0.0,0.13327,0.22259,0.0,0.13327,0.79927,27.55424,325.0,0.0,Surveiller
+B01033084,Plateaux,Agou,Agou,Gadja,rural,16785.71445,198.11641,0.0,0.28547,0.64518,0.0,0.28547,0.84776,48.47169,87.0,0.0,"Créer, conception anti-inondation"
+B01033085,Plateaux,Agou,Agou,Assahoun-Fiagbé,rural,2547.2485,36.59089,0.0,0.14827,0.25268,0.0,0.14827,0.75216,28.11589,322.0,0.0,Surveiller
+B01033086,Plateaux,Agou,Agou,Klonou,rural,1836.40271,30.88143,0.0,0.03102,0.18457,0.0,0.03102,0.70136,22.03038,351.0,0.0,Surveiller
+B01034087,Plateaux,Agou,Agou,Amoussou-Kopé,rural,10312.23916,108.15318,0.0,0.26234,0.54376,0.0,0.26234,0.90872,45.17156,120.0,0.0,"Créer, conception anti-inondation"
+B01034088,Plateaux,Agou,Agou,Agotimé-Sud (Adzakpa),rural,5662.66423,114.9305,0.0,0.35609,0.41898,0.0,0.35609,1.0,43.8811,140.0,0.0,"Créer, conception anti-inondation"
+B01034089,Plateaux,Agou,Agou,Agotimé-Nord,rural,10548.22134,246.34772,0.0,0.29837,0.54847,0.01474,0.29837,0.89902,46.18161,107.0,0.0,"Créer, conception anti-inondation"
+B02035090,Plateaux,Akébou,Akébou,Djon,rural,12660.18081,144.25199,0.0,0.00312,0.58646,0.0,0.00312,0.81636,39.8479,198.0,0.0,"Créer, conception standard"
+B02035091,Plateaux,Akébou,Akébou,Veh,rural,4900.28109,52.7592,0.0,0.00129,0.38888,0.0,0.00129,0.87547,33.09028,278.0,0.0,Surveiller
+B02035092,Plateaux,Akébou,Akébou,Kougnohou,rural,12149.20162,116.09858,0.0,0.00504,0.57789,0.0,0.00504,0.73784,37.97306,226.0,0.0,"Créer, conception standard"
+B02035093,Plateaux,Akébou,Akébou,Gbendè,rural,3114.00544,77.19507,0.0,0.00099,0.2945,0.0,0.00099,0.86716,29.14296,310.0,0.0,Surveiller
+B02035094,Plateaux,Akébou,Akébou,Yalla,rural,3312.48051,137.32659,0.0,0.00174,0.30736,0.0,0.00174,0.74893,27.30785,330.0,0.0,Surveiller
+B02036095,Plateaux,Akébou,Akébou,Sérégbénè,rural,8324.64419,169.88705,0.0,0.00314,0.49919,0.0,0.00314,0.79696,35.96968,249.0,0.0,Surveiller
+B02036096,Plateaux,Akébou,Akébou,Kpalavé,rural,7665.24416,204.03657,0.0,0.01649,0.48201,0.0,0.01649,0.85515,36.71329,240.0,0.0,"Créer, conception standard"
+B02036097,Plateaux,Akébou,Akébou,Kamina-Akébou,rural,11450.65701,294.96726,0.0,0.14527,0.56556,0.08699,0.14527,0.86023,44.47215,131.0,0.0,"Créer, conception standard"
+B02048134,Plateaux,Haho,Haho,Djemegni,rural,36576.90672,260.92128,0.0,0.39048,0.80731,0.0,0.39048,0.87732,57.64841,28.0,13.48,"Créer, conception anti-inondation"
+B03037098,Plateaux,Amou,Amou,Adiva,rural,2336.72338,18.55148,0.0,0.02468,0.23473,0.0,0.02468,0.82882,26.4591,337.0,0.0,Surveiller
+B03037099,Plateaux,Amou,Amou,Imlè-Adiva,rural,10041.09224,126.59726,0.0,0.15404,0.53821,0.0,0.15404,0.8316,41.24123,183.0,0.0,"Créer, conception anti-inondation"
+B03037100,Plateaux,Amou,Amou,Amlamé (Ouma),rural,18899.75692,78.80379,0.0,0.02476,0.66987,0.0,0.02476,0.71799,41.64981,174.0,0.0,"Créer, conception standard"
+B03038101,Plateaux,Amou,Amou,Kpatégan,rural,17720.9233,185.11605,0.0,0.1354,0.65646,0.0,0.1354,0.98538,48.67414,85.0,0.0,"Créer, conception standard"
+B03038102,Plateaux,Amou,Amou,Ekpégnon,rural,7245.19035,94.06649,0.0,0.04173,0.47028,0.0,0.04173,0.73923,34.43045,268.0,0.0,Surveiller
+B03038103,Plateaux,Amou,Amou,Amou-Oblo,rural,22608.10809,92.50691,0.0,0.03732,0.70717,0.0385,0.03732,0.77063,45.21582,119.0,0.0,"Créer, conception standard"
+B03038104,Plateaux,Amou,Amou,Sodo,rural,8532.69376,72.40839,0.0,0.02404,0.50433,0.0,0.02404,0.76925,36.03893,247.0,0.0,Surveiller
+B03039105,Plateaux,Amou,Amou,Gamé,rural,5518.62095,368.45775,0.0,0.24247,0.41362,0.0,0.24247,0.83714,38.13673,224.0,0.0,Protéger l'existant
+B03039106,Plateaux,Amou,Amou,Otadi,rural,7676.97812,256.72219,0.0,0.01904,0.48233,0.0,0.01904,0.8219,36.11204,246.0,0.0,Surveiller
+B03039107,Plateaux,Amou,Amou,Hihéatro,rural,9315.26464,126.30484,0.0,0.06168,0.5226,0.06876,0.06168,0.80065,39.52562,204.0,0.0,"Créer, conception standard"
+B03039108,Plateaux,Amou,Amou,Okpahoé,rural,2465.47937,70.36939,0.0,0.01472,0.24589,0.0,0.01472,0.77987,25.7274,339.0,0.0,Surveiller
+B03039109,Plateaux,Amou,Amou,Evou,rural,5187.63878,33.20023,0.0,0.06266,0.40074,0.0,0.06266,0.9078,35.4388,257.0,0.0,Surveiller
+B03039110,Plateaux,Amou,Amou,Témédja,rural,3194.99107,54.84722,0.0,0.10352,0.29985,0.0,0.10352,0.81913,30.44682,300.0,0.0,Surveiller
+B03039111,Plateaux,Amou,Amou,Avédjè,rural,4411.44591,96.22811,0.0,0.17255,0.367,0.01881,0.17255,0.84453,35.39794,260.0,0.0,Protéger l'existant
+B04040112,Plateaux,Anié,Anié,Pallakoko,rural,17826.33842,203.7368,0.0,0.21487,0.6577,0.0,0.21487,0.95583,49.72189,72.0,0.0,"Créer, conception anti-inondation"
+B04040113,Plateaux,Anié,Anié,Anié,rural,95578.61172,303.93317,0.03311,0.61082,1.0,0.0447,0.61082,0.8787,70.68428,2.0,99.0,"Créer, conception anti-inondation"
+B04040114,Plateaux,Anié,Anié,Kolo-Kopé,rural,19721.75375,143.04402,0.0,0.39789,0.67873,0.82522,0.39789,0.89348,69.48102,3.0,96.1,"Créer, conception anti-inondation"
+B04041115,Plateaux,Anié,Anié,Adogbénou,rural,26944.19238,493.66555,0.0,0.10402,0.74369,0.0,0.10402,0.93689,50.56579,63.0,0.0,"Créer, conception standard"
+B04041116,Plateaux,Anié,Anié,Atchinédji,rural,10756.00567,422.67277,0.0,0.46679,0.55253,0.0,0.46679,0.8944,49.32514,75.0,0.0,"Créer, conception anti-inondation"
+B04041117,Plateaux,Anié,Anié,Glitto,rural,34872.05897,406.62196,0.0,0.3588,0.79738,0.0015,0.3588,0.92581,57.61731,29.0,16.82,"Créer, conception anti-inondation"
+B05042118,Plateaux,Danyi,Danyi,Danyi-Atigba,rural,15155.07033,112.99406,0.0,0.00075,0.62391,0.0317,0.00075,0.73738,40.35291,194.0,0.0,"Créer, conception standard"
+B05042119,Plateaux,Danyi,Danyi,Yikpa,rural,1162.07435,28.26469,0.0,0.00091,0.08931,0.0,0.00091,0.7106,17.80272,362.0,0.0,Surveiller
+B05042120,Plateaux,Danyi,Danyi,Danyi-Kakpa,rural,3274.93151,45.34907,0.0,0.00075,0.30499,0.0,0.00075,0.85746,29.3638,308.0,0.0,Surveiller
+B05043121,Plateaux,Danyi,Danyi,Danyi-Kpeto-Evita,rural,6526.86297,94.49723,0.0,0.00099,0.44855,0.0254,0.00099,0.7711,33.89157,272.0,0.0,Surveiller
+B05043122,Plateaux,Danyi,Danyi,Danyi-Elavagnon,rural,7346.00198,84.28339,0.0,0.0004,0.47316,0.0,0.0004,0.85099,35.95419,251.0,0.0,Surveiller
+B05043123,Plateaux,Danyi,Danyi,Ahlon,rural,3053.39911,62.7461,0.0,0.00014,0.29041,0.0,0.00014,0.70275,25.67406,340.0,0.0,Surveiller
+B06044124,Plateaux,Est-Mono,Est-Mono,Elavagnon,rural,53404.07491,558.72523,0.0,0.14157,0.8861,0.20499,0.14157,0.8981,60.33705,16.0,56.26,"Créer, conception standard"
+B06044125,Plateaux,Est-Mono,Est-Mono,Gbadjahè,rural,13929.30366,265.28315,0.0,0.10336,0.60635,0.15435,0.10336,0.86854,46.77893,100.0,0.0,"Créer, conception standard"
+B06045126,Plateaux,Est-Mono,Est-Mono,Morétan,rural,59393.31892,818.64348,0.0,0.08103,0.90822,0.0,0.08103,0.98769,57.70347,27.0,35.42,"Créer, conception standard"
+B06045127,Plateaux,Est-Mono,Est-Mono,Badin-Copé,rural,22368.26171,393.64358,0.0,0.11936,0.70494,0.0,0.11936,0.91011,48.78702,83.0,0.0,"Créer, conception standard"
+B06045128,Plateaux,Est-Mono,Est-Mono,Kamina,rural,15178.45369,297.82918,0.0,0.07397,0.62423,0.0,0.07397,0.9138,44.72443,128.0,0.0,"Créer, conception standard"
+B06046129,Plateaux,Est-Mono,Est-Mono,Kpéssi,rural,10165.33351,96.85417,0.0,0.06928,0.54077,0.0,0.06928,0.83668,39.75001,200.0,0.0,"Créer, conception standard"
+B06046130,Plateaux,Est-Mono,Est-Mono,Nyamassila,rural,16481.69236,94.3611,0.0,0.14912,0.64137,0.06756,0.14912,0.87547,47.49788,94.0,0.0,"Créer, conception standard"
+B07047131,Plateaux,Haho,Haho,Notsé,rural,73732.5151,364.57139,0.026,0.40066,0.95324,0.01494,0.40066,0.92027,64.847,8.0,86.26,"Créer, conception anti-inondation"
+B07047132,Plateaux,Haho,Haho,Dalia,rural,28191.07955,304.1022,0.0,0.22997,0.75311,0.01982,0.22997,0.93458,53.81183,43.0,0.08,"Créer, conception anti-inondation"
+B07047133,Plateaux,Haho,Haho,Atchavé,rural,20226.21422,133.44047,0.0,0.41582,0.68399,0.02254,0.41582,0.86577,53.44226,44.0,0.0,"Créer, conception anti-inondation"
+B07048135,Plateaux,Haho,Haho,Asrama,rural,48745.85207,596.59285,0.0,0.30232,0.8671,0.00307,0.30232,0.86531,58.09793,25.0,29.18,"Créer, conception anti-inondation"
+B07049136,Plateaux,Haho,Haho,Kpédomé,rural,50776.01647,531.97407,0.00285,0.44867,0.87559,0.00915,0.44867,0.92996,62.77938,12.0,78.0,"Créer, conception anti-inondation"
+B07050137,Plateaux,Haho,Haho,Kpegnon (Haito),rural,15232.34558,220.45016,0.0,0.14225,0.62496,0.01645,0.14225,0.92535,46.67958,101.0,0.0,"Créer, conception standard"
+B07050138,Plateaux,Haho,Haho,Wahala,rural,45121.11378,526.1299,0.0,0.32428,0.70673,0.04164,0.32428,0.9997,55.5814,36.0,2.46,"Créer, conception anti-inondation"
+B08051139,Plateaux,Kloto,Kloto,Tové,rural,11399.2523,50.3249,0.00022,0.02094,0.56462,0.0,0.02094,0.77618,38.52721,216.0,0.0,"Créer, conception standard"
+B08051140,Plateaux,Kloto,Kloto,Agome-Kpalime,urbain,91933.23852,35.77163,0.45547,0.00808,0.99917,1.0,0.00808,0.2266,64.66034,,,
+B08051141,Plateaux,Kloto,Kloto,Yokélé,rural,7784.19629,48.59009,0.00561,0.01554,0.48522,0.0,0.01554,0.83668,36.45299,244.0,0.0,"Créer, conception standard"
+B08051142,Plateaux,Kloto,Kloto,Tomé,rural,5752.22221,65.138,0.0,0.04152,0.42225,0.0,0.04152,0.79465,33.61325,274.0,0.0,Surveiller
+B08051143,Plateaux,Kloto,Kloto,Kpadapé,rural,7637.62526,35.15923,0.0,0.01749,0.48126,0.11125,0.01749,0.84037,38.63263,214.0,0.0,"Créer, conception standard"
+B08051144,Plateaux,Kloto,Kloto,Womé,rural,5973.0141,26.96859,0.0,0.00285,0.43009,0.02231,0.00285,1.0,37.70674,228.0,0.0,"Créer, conception standard"
+B08051145,Plateaux,Kloto,Kloto,Gbalabé,rural,3104.84124,24.41947,0.0,0.01321,0.29389,0.0,0.01321,0.621,24.43984,345.0,0.0,Surveiller
+B08051146,Plateaux,Kloto,Kloto,Hanyigba,rural,5002.51248,18.58881,0.0,0.00185,0.39318,0.0,0.00185,0.68104,29.38488,307.0,0.0,Surveiller
+B08052147,Plateaux,Kloto,Kloto,Lavié,rural,3665.5814,72.86036,0.0,0.00116,0.32845,0.04067,0.00116,0.77525,29.4796,305.0,0.0,Surveiller
+B08052148,Plateaux,Kloto,Kloto,Lavié-Apédomé,rural,3056.55444,45.04428,0.0,0.07484,0.29063,0.07662,0.07484,0.7928,30.51027,298.0,0.0,Surveiller
+B08052149,Plateaux,Kloto,Kloto,Kpimé,rural,5920.15125,73.8519,0.0,0.00647,0.42824,0.95652,0.00647,0.69767,50.34265,67.0,14.26,"Créer, conception standard"
+B08053150,Plateaux,Kloto,Kloto,Agomé-Yoh,rural,2786.14836,14.72777,0.0,0.00231,0.27134,0.0,0.00231,0.48384,20.57672,355.0,0.0,Surveiller
+B08053151,Plateaux,Kloto,Kloto,Agomé-Tomégbé,rural,3496.05796,22.25603,0.0,0.00115,0.31859,0.0,0.00115,0.66811,26.1289,338.0,0.0,Surveiller
+B08053152,Plateaux,Kloto,Kloto,Kouma,rural,10053.68632,52.9773,0.0,0.00048,0.53848,0.07604,0.00048,0.84129,39.89536,197.0,0.0,"Créer, conception standard"
+B09054153,Plateaux,Kpélé,Kpélé,Kpélé-Govié,rural,11038.30662,134.79833,0.0,0.07904,0.55792,0.00902,0.07904,0.81728,40.42385,193.0,0.0,"Créer, conception standard"
+B09054154,Plateaux,Kpélé,Kpélé,Kpélé-Novivé,rural,29004.49597,167.46129,0.0,0.07029,0.75903,0.0,0.07029,0.92904,50.3478,65.0,0.0,"Créer, conception standard"
+B09054155,Plateaux,Kpélé,Kpélé,Kpélé-Akata,rural,5662.81368,66.69986,0.0,0.03731,0.41899,0.0,0.03731,0.89117,35.32897,262.0,0.0,Surveiller
+B09054156,Plateaux,Kpélé,Kpélé,Kpélé-Dawlotou,rural,13154.68276,321.1868,0.0,0.21352,0.59444,0.0,0.21352,0.86485,45.3448,117.0,0.0,"Créer, conception anti-inondation"
+B09055157,Plateaux,Kpélé,Kpélé,Kpélé-Nord,rural,10294.1975,73.31927,0.0,0.03576,0.5434,0.0,0.03576,0.78634,38.17788,222.0,0.0,"Créer, conception standard"
+B09055158,Plateaux,Kpélé,Kpélé,Kpélé-Dutoé,rural,4487.6014,42.39087,0.0,0.02841,0.37057,0.0,0.02841,0.62239,27.83865,323.0,0.0,Surveiller
+B09055159,Plateaux,Kpélé,Kpélé,Kpélé-Kamé,rural,9449.65921,88.45742,0.0,0.0165,0.52558,0.0,0.0165,0.73046,35.96226,250.0,0.0,Surveiller
+B09055160,Plateaux,Kpélé,Kpélé,Kpélé-Gbalédzé,rural,3793.3026,32.70421,0.0,0.01916,0.33558,0.0,0.01916,0.72584,28.32309,319.0,0.0,Surveiller
+B09055161,Plateaux,Kpélé,Kpélé,Kpélé-Centre,rural,8063.42846,104.57161,0.0,0.03743,0.49255,0.04517,0.03743,0.78726,37.0994,236.0,0.0,"Créer, conception standard"
+B10056162,Plateaux,Moyen-Mono,Moyen-Mono,Tohoun,rural,18406.36256,88.09927,0.0,0.24106,0.66436,0.0,0.24106,0.86993,48.79422,82.0,0.0,"Créer, conception anti-inondation"
+B10056163,Plateaux,Moyen-Mono,Moyen-Mono,Tado,rural,20067.79506,218.09505,0.0,0.2673,0.68235,0.3854,0.2673,0.90225,58.39326,22.0,25.68,"Créer, conception anti-inondation"
+B10056164,Plateaux,Moyen-Mono,Moyen-Mono,Ahassomè,rural,6345.09689,115.58568,0.0,0.36488,0.44267,0.0,0.36488,0.88655,42.7354,156.0,0.0,Protéger l'existant
+B10057165,Plateaux,Moyen-Mono,Moyen-Mono,Katomé,rural,8271.11455,35.72236,0.0,0.18968,0.49785,0.0,0.18968,0.86947,41.09691,186.0,0.0,"Créer, conception anti-inondation"
+B10057166,Plateaux,Moyen-Mono,Moyen-Mono,Kpékplémé,rural,20879.86409,65.20976,0.0,0.26849,0.69061,0.63959,0.26849,0.91241,64.03428,10.0,77.82,"Créer, conception anti-inondation"
+B10057167,Plateaux,Moyen-Mono,Moyen-Mono,Saligbé,rural,14594.66543,91.56214,0.0,0.27579,0.61606,0.15833,0.27579,0.88193,50.96368,60.0,0.0,"Créer, conception anti-inondation"
+B11058168,Plateaux,Ogou,Ogou,Houdou,rural,14667.22381,149.56897,0.0,0.46004,0.61709,0.0,0.46004,0.82421,50.36875,64.0,0.0,"Créer, conception anti-inondation"
+B11058169,Plateaux,Ogou,Ogou,Djama,rural,26605.77916,212.09857,0.04554,0.50104,0.74106,0.09358,0.50104,0.90225,59.57984,19.0,39.56,"Créer, conception anti-inondation"
+B11058170,Plateaux,Ogou,Ogou,Gnagna,urbain,13259.11108,53.78383,0.12307,0.23787,0.59608,0.60674,0.23787,0.77017,56.13901,,,
+B11059171,Plateaux,Ogou,Ogou,Katoré,rural,11758.93238,190.49957,0.0,0.59051,0.57109,0.0,0.59051,0.83483,51.35035,58.0,0.0,"Créer, conception anti-inondation"
+B11059172,Plateaux,Ogou,Ogou,Datcha,rural,20923.8497,135.80894,0.0,0.37899,0.69105,0.08809,0.37899,0.79465,52.87666,47.0,0.0,"Créer, conception anti-inondation"
+B11059173,Plateaux,Ogou,Ogou,Akparé,rural,15744.85796,207.92472,0.0,0.55925,0.63185,0.0,0.55925,1.0,56.45914,30.0,8.1,"Créer, conception anti-inondation"
+B11060174,Plateaux,Ogou,Ogou,Gléi,rural,59482.57441,526.89991,0.00865,0.29232,0.90854,0.00232,0.29232,0.84268,59.08796,21.0,43.52,"Créer, conception anti-inondation"
+B11061175,Plateaux,Ogou,Ogou,Ountivou,rural,42841.9212,364.3707,0.0,0.55245,0.84023,0.04536,0.55245,0.97568,65.07896,7.0,92.84,"Créer, conception anti-inondation"
+B12062176,Plateaux,Wawa,Wawa,Kpété-Béna,rural,10441.35954,123.12454,0.0,0.00477,0.54635,0.0,0.00477,0.82097,38.36887,219.0,0.0,"Créer, conception standard"
+B12062177,Plateaux,Wawa,Wawa,Tomégbé,rural,8189.3016,102.98602,0.0,0.00396,0.49578,0.0,0.00396,0.86115,37.13338,235.0,0.0,"Créer, conception standard"
+B12062178,Plateaux,Wawa,Wawa,Badou,rural,20037.28447,91.84355,0.0,0.0104,0.68204,0.0,0.0104,0.77202,42.92995,153.0,0.0,"Créer, conception standard"
+B12062179,Plateaux,Wawa,Wawa,Késsibo,rural,8563.78089,111.41081,0.0,0.00061,0.50509,0.0,0.00061,0.78126,35.84084,253.0,0.0,Surveiller
+B12063180,Plateaux,Wawa,Wawa,Gbadi-N'kougna,rural,6187.27822,155.51961,0.0,0.00065,0.43742,0.06,0.00065,0.83668,35.44354,255.0,0.0,Surveiller
+B12063181,Plateaux,Wawa,Wawa,Ekéto,rural,8167.82757,177.6921,0.0,0.00072,0.49523,0.0,0.00072,0.86716,37.16673,234.0,0.0,"Créer, conception standard"
+B12063182,Plateaux,Wawa,Wawa,Gobé,rural,1916.52406,30.84209,0.0,0.00083,0.19346,0.0,0.00083,0.7263,22.28087,350.0,0.0,Surveiller
+B12064183,Plateaux,Wawa,Wawa,Klabé-Efoukpa,rural,15487.4853,156.3147,0.0,0.0019,0.62842,0.0,0.0019,0.8339,41.85292,170.0,0.0,"Créer, conception standard"
+B12064184,Plateaux,Wawa,Wawa,Ounabé,rural,5400.94477,71.92346,0.0,0.00094,0.40913,0.0,0.00094,0.71106,30.60523,297.0,0.0,Surveiller
+B12064185,Plateaux,Wawa,Wawa,Okou,rural,9166.14215,128.52776,0.0,0.00066,0.51924,0.0,0.00066,0.8376,37.53465,233.0,0.0,"Créer, conception standard"
+B12064186,Plateaux,Wawa,Wawa,Doumé,rural,5260.48888,65.40975,0.0,0.00181,0.40364,0.0,0.00181,0.87916,33.76534,273.0,0.0,Surveiller
+C01065187,Centrale,Blitta,Blitta,Pagala-Gare,rural,15610.03004,209.65555,0.0,0.05214,0.63006,0.05583,0.05214,0.90364,45.43455,114.0,0.0,"Créer, conception standard"
+C01065188,Centrale,Blitta,Blitta,Waragni,rural,2978.43039,54.69089,0.0,0.0464,0.28524,0.0,0.0464,0.84914,29.32025,309.0,0.0,Surveiller
+C01065189,Centrale,Blitta,Blitta,Blitta-Village,rural,77399.00329,72.22351,0.0,0.03746,0.96335,0.2862,0.03746,0.87362,62.47934,13.0,70.94,"Créer, conception standard"
+C01065190,Centrale,Blitta,Blitta,Blitta,rural,98865.62357,102.64779,0.0,0.07701,1.0,0.03481,0.07701,0.88748,59.98576,18.0,51.48,"Créer, conception standard"
+C01065191,Centrale,Blitta,Blitta,Yaloumbè,rural,4472.73692,85.70263,0.0,0.02695,0.36988,0.0,0.02695,0.8436,32.20613,285.0,0.0,Surveiller
+C01065192,Centrale,Blitta,Blitta,Tchaloudè,rural,6142.58108,153.97093,0.0,0.06892,0.43591,0.0,0.06892,0.81959,35.20674,264.0,0.0,Surveiller
+C01065193,Centrale,Blitta,Blitta,Doufouli,rural,1751.4189,129.62187,0.0,0.04252,0.17471,0.0,0.04252,0.99462,27.73104,324.0,0.0,Surveiller
+C01066194,Centrale,Blitta,Blitta,Tcharè-Baou,rural,7946.99085,172.52169,0.0,0.0624,0.48953,0.00354,0.0624,0.80527,37.00536,237.0,0.0,Surveiller
+C01066195,Centrale,Blitta,Blitta,Koffiti,rural,5804.60404,161.11006,0.0,0.09745,0.42413,0.0,0.09745,0.96322,38.17868,221.0,0.0,"Créer, conception standard"
+C01066196,Centrale,Blitta,Blitta,Langabou,rural,10845.75171,257.04804,0.0,0.09322,0.55426,0.0,0.09322,0.87685,41.57189,175.0,0.0,"Créer, conception standard"
+C01066197,Centrale,Blitta,Blitta,Agbandi,rural,5933.51376,193.08819,0.0,0.07871,0.42871,0.0,0.07871,0.98677,38.45784,218.0,0.0,"Créer, conception standard"
+C01067198,Centrale,Blitta,Blitta,Tintchro,rural,1570.67654,163.51211,0.0,0.00668,0.15203,0.0,0.00668,0.88748,23.96453,347.0,0.0,Surveiller
+C01067199,Centrale,Blitta,Blitta,Welly,rural,7245.12017,378.41044,0.0,0.07173,0.47028,0.0,0.07173,0.89071,38.05998,225.0,0.0,"Créer, conception standard"
+C01067200,Centrale,Blitta,Blitta,Pagala-Village,rural,2125.63194,121.6312,0.0,0.05612,0.21502,0.22858,0.05612,0.86392,31.57322,289.0,0.0,Surveiller
+C01067201,Centrale,Blitta,Blitta,Tchifama,rural,3008.97839,69.6361,0.0,0.00584,0.28736,0.05064,0.00584,0.7965,28.55387,315.0,0.0,Surveiller
+C01067202,Centrale,Blitta,Blitta,Atchintsè,rural,2949.17512,256.81985,0.0,0.00215,0.28318,0.0,0.00215,0.76463,26.66282,334.0,0.0,Surveiller
+C01067203,Centrale,Blitta,Blitta,Diguengué,rural,837.52444,98.36131,0.0,0.00086,0.02114,0.0,0.00086,0.78126,16.4879,363.0,0.0,Surveiller
+C01067204,Centrale,Blitta,Blitta,Yégué,rural,1160.82415,72.85612,0.0,0.00035,0.08909,0.0,0.00035,0.73415,18.25361,361.0,0.0,Surveiller
+C01067205,Centrale,Blitta,Blitta,Dikpéléou,rural,997.90146,19.73496,0.0,0.0,0.05761,0.0,0.0,0.62562,14.81679,364.0,0.0,Surveiller
+C01067206,Centrale,Blitta,Blitta,Katchenkè,rural,1407.75385,143.24994,0.0,0.00255,0.12924,0.0,0.00255,0.83113,21.84322,353.0,0.0,Surveiller
+C01067207,Centrale,Blitta,Blitta,M'Poti,rural,3439.19612,273.70061,0.0,0.00381,0.31518,0.0,0.00381,0.7965,28.61323,314.0,0.0,Surveiller
+C02068208,Centrale,Mô,Sotouboua,Kagnigbara,rural,203.65336,248.32277,0.0,0.14157,0.0,0.0,0.14157,0.77294,18.29033,360.0,0.0,Surveiller
+C02068209,Centrale,Mô,Sotouboua,Boulohou,rural,1255.01383,563.45715,0.0,0.02235,0.10533,0.0,0.02235,0.73415,19.34323,358.0,0.0,Surveiller
+C02068210,Centrale,Mô,Sotouboua,Djarkpanga,rural,2639.86833,278.9329,0.0,0.2321,0.26012,0.0,0.2321,0.88886,32.82394,280.0,0.0,Protéger l'existant
+C02069211,Centrale,Mô,Sotouboua,Saïboudè,rural,2357.28764,198.36642,0.0,0.10326,0.23655,0.0,0.10326,0.79049,27.33696,329.0,0.0,Surveiller
+C02069212,Centrale,Mô,Sotouboua,Tindjasse,rural,2560.941,182.94294,0.0,0.22107,0.2538,0.00334,0.22107,0.87639,32.16801,286.0,0.0,Protéger l'existant
+C03070213,Centrale,Sotouboua,Sotouboua,Tabindè,rural,5424.64383,239.28534,0.0,0.037,0.41004,0.0,0.037,0.87131,34.56791,266.0,0.0,Surveiller
+C03070214,Centrale,Sotouboua,Sotouboua,Sotouboua,rural,22142.21157,552.7355,0.01456,0.04164,0.70283,0.00332,0.04164,0.89025,46.8174,98.0,0.0,"Créer, conception standard"
+C03070215,Centrale,Sotouboua,Sotouboua,Kaniamboua,rural,1886.33925,45.12825,0.0,0.03842,0.19016,0.83779,0.03842,0.91057,43.34167,148.0,5.06,"Créer, conception standard"
+C03071216,Centrale,Sotouboua,Sotouboua,Séssaro,rural,8780.18363,191.69005,0.0,0.06699,0.51028,0.0,0.06699,0.96506,41.05232,187.0,0.0,"Créer, conception standard"
+C03071217,Centrale,Sotouboua,Sotouboua,Tittigbe,rural,6432.90051,112.25162,0.0,0.05832,0.44553,0.0,0.05832,0.84176,35.82267,254.0,0.0,Surveiller
+C03071218,Centrale,Sotouboua,Sotouboua,Aouda,rural,12398.80338,359.38664,0.0,0.02699,0.58212,0.00847,0.02699,0.86762,41.34614,180.0,0.0,"Créer, conception standard"
+C03071219,Centrale,Sotouboua,Sotouboua,Adjengré,rural,13716.0538,288.60023,0.0,0.01873,0.60314,0.01052,0.01873,0.85053,41.72112,173.0,0.0,"Créer, conception standard"
+C03071220,Centrale,Sotouboua,Sotouboua,Fazao,rural,17.22206,588.37269,0.0,0.03533,0.0,0.0,0.03533,0.50185,10.7437,365.0,0.0,Surveiller
+C03072221,Centrale,Sotouboua,Sotouboua,Kazaboua,rural,5480.98688,152.77988,0.0,0.07046,0.41219,0.0,0.07046,0.84684,34.83359,265.0,0.0,Surveiller
+C03072222,Centrale,Sotouboua,Sotouboua,Bodjondè,rural,1802.33224,72.31715,0.0,0.03055,0.18067,0.0,0.03055,0.88979,25.63361,341.0,0.0,Surveiller
+C03072223,Centrale,Sotouboua,Sotouboua,Tchébébé,rural,11434.2024,431.59235,0.0,0.02444,0.56526,0.00283,0.02444,0.9489,42.1338,163.0,0.0,"Créer, conception standard"
+C04073224,Centrale,Tchamba,Tchamba,Affem,rural,12120.84819,132.64724,0.0,0.03133,0.5774,0.0,0.03133,0.86993,41.12112,185.0,0.0,"Créer, conception standard"
+C04073225,Centrale,Tchamba,Tchamba,Alibi I,rural,8947.997,181.98192,0.0,0.03467,0.46669,0.02313,0.03467,0.84499,36.72336,239.0,0.0,"Créer, conception standard"
+C04073226,Centrale,Tchamba,Tchamba,Larini,rural,19577.93677,120.67964,0.01636,0.0312,0.53336,0.51278,0.0312,0.96737,51.56148,57.0,4.94,"Créer, conception standard"
+C04073227,Centrale,Tchamba,Tchamba,Kri-Kri,rural,5475.04543,88.95242,0.0,0.02827,0.41197,0.0,0.02827,0.9198,35.44004,256.0,0.0,Surveiller
+C04073228,Centrale,Tchamba,Tchamba,Tchamba,rural,51412.71372,304.44403,0.01924,0.03119,0.61115,0.09317,0.03119,0.93366,45.60635,112.0,0.0,"Créer, conception standard"
+C04074229,Centrale,Tchamba,Tchamba,Bago,rural,27878.59084,638.88476,0.0,0.06094,0.70924,0.0,0.06094,0.91934,47.97539,89.0,0.0,"Créer, conception standard"
+C04074230,Centrale,Tchamba,Tchamba,Koussountou,rural,24763.54691,725.65023,0.0,0.04281,0.44677,0.0,0.04281,0.86947,36.11651,245.0,0.0,Surveiller
+C04075231,Centrale,Tchamba,Tchamba,Balanka,rural,9922.11798,87.94747,0.0,0.03449,0.17173,0.04692,0.03449,0.82698,25.03697,342.0,0.0,Surveiller
+C04075232,Centrale,Tchamba,Tchamba,Goubi,rural,14792.72288,418.47338,0.0,0.05548,0.54464,0.23736,0.05548,0.94705,46.58366,102.0,0.0,"Créer, conception standard"
+C04075233,Centrale,Tchamba,Tchamba,Kaboli,rural,33900.63355,462.54087,0.0,0.05678,0.2918,0.00264,0.05678,0.9078,31.01656,294.0,0.0,Surveiller
+C05076234,Centrale,Tchaoudjo,Tchaoudjo,Tchalo,rural,9271.72087,156.57321,0.0,0.01473,0.52162,0.02304,0.01473,0.82605,38.14126,223.0,0.0,"Créer, conception standard"
+C05076235,Centrale,Tchaoudjo,Tchaoudjo,Kadambara,rural,16801.17717,281.8494,0.00281,0.04422,0.64537,0.00433,0.04422,0.90503,44.88643,123.0,0.0,"Créer, conception standard"
+C05076236,Centrale,Tchaoudjo,Tchaoudjo,Kparataou,rural,13737.24362,348.78246,0.0,0.03404,0.54345,0.13363,0.03404,0.86115,42.31437,160.0,0.0,"Créer, conception standard"
+C05076237,Centrale,Tchaoudjo,Tchaoudjo,Sokodè (Komah),urbain,85029.15229,95.05498,0.19362,0.01494,0.98292,0.35998,0.01494,0.86854,64.1859,,,
+C05076238,Centrale,Tchaoudjo,Tchaoudjo,Kpangalam,rural,41461.93272,173.40262,0.0546,0.01549,0.83341,0.03435,0.01549,0.8339,51.01136,59.0,0.78,"Créer, conception standard"
+C05077239,Centrale,Tchaoudjo,Tchaoudjo,Lama-Tessi,rural,22808.64545,377.50336,0.0,0.01939,0.709,0.0,0.01939,0.88332,46.41429,105.0,0.0,"Créer, conception standard"
+C05078240,Centrale,Tchaoudjo,Tchaoudjo,Kéméni,rural,2322.32057,66.2953,0.0,0.0177,0.23344,0.0,0.0177,0.84914,26.67452,333.0,0.0,Surveiller
+C05078241,Centrale,Tchaoudjo,Tchaoudjo,Aléhéridè,rural,5580.46377,164.06118,0.0,0.01189,0.41594,0.0,0.01189,0.9235,35.34517,261.0,0.0,Surveiller
+C05078242,Centrale,Tchaoudjo,Tchaoudjo,Kolina,rural,4013.20305,220.60613,0.0,0.01301,0.34731,0.00277,0.01301,0.81312,30.47045,299.0,0.0,Surveiller
+C05078243,Centrale,Tchaoudjo,Tchaoudjo,Amaïde,rural,3632.55967,175.07802,0.0,0.01461,0.32656,0.01041,0.01461,0.88424,31.24791,290.0,0.0,Surveiller
+C05079244,Centrale,Tchaoudjo,Tchaoudjo,Wassarabo,rural,2406.04211,47.74057,0.0,0.00671,0.24081,0.0,0.00671,0.93274,28.42143,317.0,0.0,Surveiller
+C05079245,Centrale,Tchaoudjo,Tchaoudjo,Kpassaouade,rural,3560.79694,117.84779,0.0,0.01513,0.2624,0.0,0.01513,0.87639,28.32657,318.0,0.0,Surveiller
+C05079246,Centrale,Tchaoudjo,Tchaoudjo,Agouloudè,rural,12362.11812,312.40782,0.0,0.02843,0.5815,0.0,0.02843,0.84591,40.74693,189.0,0.0,"Créer, conception standard"
+D01080247,Kara,Assoli,Assoli,Dako (Daoude),rural,11084.88259,245.20568,0.0,0.01215,0.5588,0.0,0.01215,0.78264,38.24793,220.0,0.0,"Créer, conception standard"
+D01080248,Kara,Assoli,Assoli,Bouladè,rural,13207.20839,67.56245,0.0,0.02724,0.59527,0.0,0.02724,0.87732,41.90189,168.0,0.0,"Créer, conception standard"
+D01080249,Kara,Assoli,Assoli,Bafilo,rural,42954.93442,93.17562,0.04573,0.01476,0.84077,0.01301,0.01476,0.80804,50.34732,66.0,0.52,"Créer, conception standard"
+D01081250,Kara,Assoli,Assoli,Alédjo,rural,15079.11825,134.38305,0.0,0.00195,0.62286,0.07298,0.00195,0.80204,42.4538,158.0,0.0,"Créer, conception standard"
+D01081251,Kara,Assoli,Assoli,Koumondè,rural,7096.05565,19.66435,0.0,0.00214,0.46595,0.0,0.00214,0.51432,28.96736,313.0,0.0,Surveiller
+D01082252,Kara,Assoli,Assoli,Soudou,rural,32505.2943,291.88221,0.0,0.03791,0.78275,0.01041,0.03791,0.89209,50.11807,68.0,0.0,"Créer, conception standard"
+D02083253,Kara,Bassar,Bassar,Baghan,rural,2175.80817,201.67774,0.0,0.12135,0.21987,0.06069,0.12135,0.71106,26.657,335.0,0.0,Surveiller
+D02083254,Kara,Bassar,Bassar,Bassar,rural,45754.08791,1197.58487,0.00416,0.03182,0.85391,0.18116,0.03182,0.8787,55.99012,34.0,17.62,"Créer, conception standard"
+D02083255,Kara,Bassar,Bassar,Kalanga,rural,6009.83137,137.46111,0.0,0.11174,0.43137,0.26099,0.11174,0.8316,41.34109,181.0,0.0,"Créer, conception standard"
+D02084256,Kara,Bassar,Bassar,Dimori,rural,11032.40176,555.58074,0.0,0.09154,0.55781,0.16609,0.09154,0.86438,44.75291,127.0,0.0,"Créer, conception standard"
+D02084257,Kara,Bassar,Bassar,Bitchabe,rural,6206.32506,169.38816,0.0,0.09516,0.43806,0.37107,0.09516,0.84868,43.82081,142.0,0.04,"Créer, conception standard"
+D02084258,Kara,Bassar,Bassar,Bangeli,rural,14879.06771,267.67684,0.0,0.12089,0.62008,0.01358,0.12089,0.82328,43.95824,139.0,0.0,"Créer, conception standard"
+D02085259,Kara,Bassar,Bassar,Manga,rural,5788.69527,105.42996,0.0,0.13286,0.42356,0.30142,0.13286,0.78172,41.26244,182.0,0.0,"Créer, conception standard"
+D02085260,Kara,Bassar,Bassar,Kabou,rural,29360.07956,444.87011,0.0,0.08247,0.76156,0.17906,0.08247,0.9138,53.96916,42.0,0.16,"Créer, conception standard"
+D02086261,Kara,Bassar,Bassar,Sanda-Afohou,rural,4528.9399,107.63141,0.0,0.05397,0.37248,0.03324,0.05397,0.81959,33.03486,279.0,0.0,Surveiller
+D02086262,Kara,Bassar,Bassar,Sanda-Kagbanda,rural,7078.56533,99.21678,0.0,0.07135,0.46544,0.04177,0.07135,0.83668,37.61342,232.0,0.0,"Créer, conception standard"
+D03087263,Kara,Binah,Binah,Solla,rural,9581.90109,72.67213,0.0,0.07814,0.52847,0.0,0.07814,0.80389,38.77926,213.0,0.0,"Créer, conception standard"
+D03087264,Kara,Binah,Binah,Pessaré,rural,5023.63681,33.70057,0.0,0.15392,0.19421,0.0,0.15392,0.8339,27.5249,326.0,0.0,Surveiller
+D03087265,Kara,Binah,Binah,Boufalé,rural,3963.10586,84.51171,0.0,0.10439,0.24553,0.0,0.10439,0.73138,26.53664,336.0,0.0,Surveiller
+D03087266,Kara,Binah,Binah,Pitikita,rural,3738.89042,41.11834,0.0,0.07829,0.0573,0.0,0.07829,0.73415,18.54092,359.0,0.0,Surveiller
+D03087267,Kara,Binah,Binah,Lama-Dessi,rural,7138.66381,46.81204,0.0,0.20014,0.23626,0.0,0.20014,0.77802,29.01373,312.0,0.0,Protéger l'existant
+D03087268,Kara,Binah,Binah,Pagouda,rural,16463.05048,105.13032,0.0,0.13165,0.23607,0.0,0.13165,0.80389,28.15352,321.0,0.0,Surveiller
+D03088269,Kara,Binah,Binah,Sirka,rural,8384.93579,101.73818,0.0,0.15453,0.50069,0.12488,0.15453,0.81174,41.85072,171.0,0.0,"Créer, conception anti-inondation"
+D03088270,Kara,Binah,Binah,Kétao,rural,14046.64716,40.26284,0.0,0.26099,0.16513,0.0,0.26099,0.7771,27.36684,328.0,0.0,Protéger l'existant
+D03088271,Kara,Binah,Binah,Kémérida,rural,5699.81912,23.48552,0.0,0.12226,0.3716,0.0,0.12226,0.76648,32.6388,282.0,0.0,Surveiller
+D04089272,Kara,Dankpen,Dankpen,Naompoch,rural,12702.09206,155.56325,0.0,0.32674,0.58715,0.04186,0.32674,0.85145,47.88712,90.0,0.0,"Créer, conception anti-inondation"
+D04089273,Kara,Dankpen,Dankpen,Katchamba,rural,9917.82956,141.70761,0.0,0.5333,0.53564,0.0,0.5333,0.8085,48.26186,88.0,0.0,"Créer, conception anti-inondation"
+D04089274,Kara,Dankpen,Dankpen,Guérin-Kouka,rural,52457.89322,278.91217,0.0,0.31013,0.88238,0.19257,0.31013,0.81128,61.57461,15.0,70.82,"Créer, conception anti-inondation"
+D04089275,Kara,Dankpen,Dankpen,Koulféikou,rural,16261.26548,147.88551,0.0,0.6822,0.58418,0.0,0.6822,0.92073,55.42561,37.0,5.54,"Créer, conception anti-inondation"
+D04090276,Kara,Dankpen,Dankpen,Namon,rural,8472.5454,108.09586,0.0,0.14157,0.50286,0.02226,0.14157,0.90641,41.51927,178.0,0.0,"Créer, conception standard"
+D04090277,Kara,Dankpen,Dankpen,Natchiboré,rural,14028.48242,201.99896,0.0,0.28595,0.60783,0.01201,0.28595,0.83898,47.05205,97.0,0.0,"Créer, conception anti-inondation"
+D04090278,Kara,Dankpen,Dankpen,Natchitikpi,rural,8205.53185,102.65273,0.0,0.24353,0.49619,0.12873,0.24353,0.89256,45.14395,122.0,0.0,"Créer, conception anti-inondation"
+D04090279,Kara,Dankpen,Dankpen,Koutchitchéou,rural,8613.57855,128.13231,0.0,0.16634,0.50629,0.57429,0.16634,0.77525,50.56927,62.0,3.36,"Créer, conception anti-inondation"
+D04091280,Kara,Dankpen,Dankpen,Nawaré,rural,21207.03788,242.32406,0.0,0.43745,0.69385,0.09577,0.43745,0.78726,54.16365,41.0,0.0,"Créer, conception anti-inondation"
+D04091281,Kara,Dankpen,Dankpen,Bapuré,rural,24311.87071,238.20363,0.0,0.3465,0.72229,0.336,0.3465,0.8473,59.4875,20.0,41.0,"Créer, conception anti-inondation"
+D04091282,Kara,Dankpen,Dankpen,Nandouta,rural,20903.45341,410.78979,0.0,0.59669,0.69085,0.0,0.59669,0.84406,56.44894,31.0,3.54,"Créer, conception anti-inondation"
+D04091283,Kara,Dankpen,Dankpen,Kidjabou,rural,29833.62956,457.77395,0.0,0.59207,0.76489,0.17062,0.59207,0.89533,63.75629,11.0,97.98,"Créer, conception anti-inondation"
+D05092284,Kara,Doufelgou,Doufelgou,Siou,rural,10670.10929,55.91887,0.0,0.10054,0.55086,0.0,0.10054,0.80573,40.16003,196.0,0.0,"Créer, conception standard"
+D05092285,Kara,Doufelgou,Doufelgou,Agbandè-Yaka,rural,4911.38365,100.93434,0.0,0.12206,0.38935,0.0,0.12206,0.93043,36.62369,242.0,0.0,Surveiller
+D05092286,Kara,Doufelgou,Doufelgou,Niamtougou,rural,16105.99391,43.59642,0.0,0.10333,0.63657,0.57037,0.10333,0.8339,55.61502,35.0,16.84,"Créer, conception standard"
+D05092287,Kara,Doufelgou,Doufelgou,Ténéga,rural,4171.26972,31.1015,0.0,0.06822,0.35535,0.0,0.06822,0.77664,31.11114,292.0,0.0,Surveiller
+D05092288,Kara,Doufelgou,Doufelgou,Baga,rural,7698.42355,28.29307,0.0,0.068,0.48291,0.0,0.068,0.85145,37.70553,229.0,0.0,"Créer, conception standard"
+D05092289,Kara,Doufelgou,Doufelgou,Pouda,rural,3035.16085,69.67727,0.0,0.05597,0.28916,0.0,0.05597,0.78911,28.46811,316.0,0.0,Surveiller
+D05092290,Kara,Doufelgou,Doufelgou,Massédéna,rural,3132.06101,171.36785,0.0,0.04477,0.29571,0.0,0.04477,0.86161,29.95589,302.0,0.0,Surveiller
+D05092291,Kara,Doufelgou,Doufelgou,Koka,rural,4422.10331,33.47108,0.0,0.14293,0.36751,0.23939,0.14293,0.65333,35.41316,258.0,0.0,Surveiller
+D05093292,Kara,Doufelgou,Doufelgou,Léon,rural,1669.12723,119.44596,0.0,0.11729,0.16469,0.0,0.11729,0.89394,26.81227,332.0,0.0,Surveiller
+D05093293,Kara,Doufelgou,Doufelgou,Alloum,rural,4205.33354,109.1185,0.0,0.13796,0.35704,0.0,0.13796,0.87501,34.54112,267.0,0.0,Surveiller
+D05093294,Kara,Doufelgou,Doufelgou,Kadjalla,rural,3555.44449,214.3182,0.0,0.19484,0.3221,0.0,0.19484,0.86208,34.02233,270.0,0.0,Protéger l'existant
+D05093295,Kara,Doufelgou,Doufelgou,Tchoré,rural,919.3114,56.23032,0.0,0.08008,0.04053,0.0,0.08008,0.83252,19.8734,357.0,0.0,Surveiller
+D05093296,Kara,Doufelgou,Doufelgou,Défalé,rural,7783.77874,128.60169,0.0,0.02921,0.48521,0.0,0.02921,0.79973,35.9871,248.0,0.0,Surveiller
+D05093297,Kara,Doufelgou,Doufelgou,Kpaha,rural,1743.44829,59.50686,0.0,0.03582,0.17376,0.0,0.03582,0.78818,23.43038,348.0,0.0,Surveiller
+D06094298,Kara,Kéran,Kéran,Kantè,rural,27944.43284,200.01035,0.0,0.19922,0.75128,0.0,0.19922,0.88563,51.74815,53.0,0.0,"Créer, conception anti-inondation"
+D06094299,Kara,Kéran,Kéran,Pessidè,rural,15573.04236,544.4493,0.0,0.29025,0.62957,0.0,0.29025,0.88886,48.76503,84.0,0.0,"Créer, conception anti-inondation"
+D06094300,Kara,Kéran,Kéran,Akpontè,rural,5759.6831,146.6952,0.0,0.41721,0.42252,0.0,0.41721,0.9549,44.34297,134.0,0.0,Protéger l'existant
+D06095301,Kara,Kéran,Kéran,Hélota,rural,12947.44957,257.29029,0.0,0.34086,0.59113,0.00238,0.34086,0.82882,47.08644,96.0,0.0,"Créer, conception anti-inondation"
+D06095302,Kara,Kéran,Kéran,Ossacré,rural,10088.3574,127.48737,0.0,0.2513,0.53919,0.0,0.2513,0.77248,42.04341,165.0,0.0,"Créer, conception anti-inondation"
+D06095303,Kara,Kéran,Kéran,Ataloté,rural,10200.39367,229.89638,0.0,0.28968,0.54149,0.0,0.28968,0.89856,45.42453,115.0,0.0,"Créer, conception anti-inondation"
+D06096304,Kara,Kéran,Kéran,Nadoba,rural,21353.09569,115.94465,0.0,0.2006,0.69528,0.01565,0.2006,0.75078,47.15154,95.0,0.0,"Créer, conception anti-inondation"
+D06096305,Kara,Kéran,Kéran,Warengo,rural,8855.95836,74.87909,0.0,0.1256,0.51207,0.0396,0.1256,0.84314,40.64983,191.0,0.0,"Créer, conception standard"
+D06096306,Kara,Kéran,Kéran,Koutougou,rural,4674.96824,98.3467,0.0,0.02565,0.37908,0.0,0.02565,0.89302,33.53669,275.0,0.0,Surveiller
+D07097307,Kara,Kozah,Kozah,Landa,rural,9830.5197,31.8392,0.0,0.19069,0.5072,0.0,0.19069,0.74847,39.07134,212.0,0.0,Protéger l'existant
+D07097308,Kara,Kozah,Kozah,Soumdina,rural,6961.2306,27.22599,0.0,0.12163,0.46196,0.0,0.12163,0.74708,35.85247,252.0,0.0,Surveiller
+D07097309,Kara,Kozah,Kozah,Lassa,rural,16926.505,55.28517,0.00702,0.09805,0.64692,0.0,0.09805,0.71983,42.23431,161.0,0.0,"Créer, conception standard"
+D07097310,Kara,Kozah,Kozah,Kara,urbain,94804.8615,127.43054,0.25261,0.17495,1.0,0.31599,0.17495,0.77156,65.2501,,,
+D07098311,Kara,Kozah,Kozah,Kouméa,rural,10651.73851,48.30969,0.0,0.21577,0.5505,0.0,0.21577,0.85422,43.42003,146.0,0.0,"Créer, conception anti-inondation"
+D07098312,Kara,Kozah,Kozah,Tcharè,rural,3815.8587,10.14134,0.0,0.04655,0.33681,0.0,0.04655,0.75262,29.45595,306.0,0.0,Surveiller
+D07098313,Kara,Kozah,Kozah,Pya,rural,16104.83,38.22971,0.0,0.15468,0.63656,0.0,0.15468,0.6053,40.6619,190.0,0.0,"Créer, conception anti-inondation"
+D07098314,Kara,Kozah,Kozah,Tchitchao,rural,8870.8033,33.18604,0.0,0.19523,0.51242,0.0,0.19523,0.85607,41.52275,177.0,0.0,"Créer, conception anti-inondation"
+D07098315,Kara,Kozah,Kozah,Bohou,rural,12607.7812,34.05368,0.0,0.07881,0.5856,0.0,0.07881,0.58637,36.72748,238.0,0.0,Surveiller
+D07098316,Kara,Kozah,Kozah,Sara-Kawa,rural,4429.25545,87.19365,0.0,0.16975,0.36784,0.0,0.16975,0.79465,34.00166,271.0,0.0,Protéger l'existant
+D07098317,Kara,Kozah,Kozah,Yadè,rural,7549.5499,19.94094,0.0,0.16083,0.47885,0.0,0.16083,0.76278,37.62609,231.0,0.0,Protéger l'existant
+D07099318,Kara,Kozah,Kozah,Awandjélo,rural,12525.35114,79.7975,0.0,0.06531,0.58423,0.0,0.06531,0.72815,39.23854,208.0,0.0,"Créer, conception standard"
+D07099319,Kara,Kozah,Kozah,Kpinzindè,rural,11623.55827,119.91524,0.0,0.07819,0.56868,0.0,0.07819,0.86254,41.56174,176.0,0.0,"Créer, conception standard"
+D07100320,Kara,Kozah,Kozah,Djamdè,rural,3231.62362,216.43602,0.0,0.06833,0.30222,0.0,0.06833,0.84499,30.35518,301.0,0.0,Surveiller
+D07100321,Kara,Kozah,Kozah,Atchangbadè,rural,18904.84933,148.88485,0.0,0.06601,0.66993,0.00818,0.06601,0.80389,44.35856,133.0,0.0,"Créer, conception standard"
+E01101322,Savanes,Cinkassé,Cinkassé,Gouloungoussi,rural,4300.62844,17.66994,0.0,0.31356,0.0,0.0,0.31356,0.74385,21.14807,354.0,0.0,Protéger l'existant
+E01101323,Savanes,Cinkassé,Cinkassé,Noaga,rural,1351.87215,11.22059,0.0,0.34809,0.0,0.0,0.34809,0.8593,24.14784,346.0,0.0,Protéger l'existant
+E01101324,Savanes,Cinkassé,Cinkassé,Boadé,urbain,46270.25455,61.4914,0.16124,0.20558,0.11603,0.0,0.20558,0.7577,23.90679,,,
+E01102326,Savanes,Cinkassé,Cinkassé,Biankouri,rural,15559.89987,34.86928,0.0,0.24746,0.27587,0.0,0.24746,0.65425,29.0689,311.0,0.0,Protéger l'existant
+E01102327,Savanes,Cinkassé,Cinkassé,Nadjoundi,rural,10168.01076,39.44685,0.0,0.29516,0.24163,0.0,0.29516,0.76232,30.81469,296.0,0.0,Protéger l'existant
+E01102328,Savanes,Cinkassé,Cinkassé,Timbou,rural,16092.88744,46.24701,0.0,0.30153,0.03776,0.01311,0.30153,0.84129,24.62904,344.0,0.0,Protéger l'existant
+E01102329,Savanes,Cinkassé,Cinkassé,Sam-Naba,rural,9367.47367,44.8586,0.0,0.17545,0.27134,0.01351,0.17545,0.76371,29.90681,303.0,0.0,Protéger l'existant
+E02103330,Savanes,Kpendjal,Kpendjal,Tambigou,rural,4299.37643,100.88414,0.0,0.96127,0.28885,0.57504,0.96127,0.77756,57.83165,26.0,40.46,"Créer, conception anti-inondation"
+E02103331,Savanes,Kpendjal,Kpendjal,Koundjoaré,rural,17254.4925,260.68875,0.0,0.58037,0.36234,0.02532,0.58037,0.9041,44.68932,129.0,0.0,Protéger l'existant
+E02103332,Savanes,Kpendjal,Kpendjal,Mandouri,rural,18144.133,354.2121,0.0,0.919,0.42192,0.35786,0.919,0.89209,60.25604,17.0,51.46,"Créer, conception anti-inondation"
+E02104333,Savanes,Kpendjal,Kpendjal,Borgou,rural,22484.672,388.51349,0.0,0.66672,0.64022,0.28787,0.66672,0.85192,61.73911,14.0,74.52,"Créer, conception anti-inondation"
+E03105334,Savanes,Kpendjal-Ouest,Kpendjal,Naki-Est,rural,26579.8081,138.05041,0.0,0.21934,0.74086,0.01317,0.21934,0.87316,51.74769,54.0,0.0,"Créer, conception anti-inondation"
+E03105335,Savanes,Kpendjal-Ouest,Kpendjal,Nayéga,rural,6958.462,33.45959,0.0,0.27936,0.46188,0.0,0.27936,0.72722,38.6066,215.0,0.0,Protéger l'existant
+E03105336,Savanes,Kpendjal-Ouest,Kpendjal,Ogaro,rural,22513.0045,179.18513,0.0,0.40006,0.70629,0.09777,0.40006,0.90364,56.2808,33.0,0.0,"Créer, conception anti-inondation"
+E03106337,Savanes,Kpendjal-Ouest,Kpendjal,Papri,rural,15016.225,28.42142,0.0,0.30109,0.4777,0.0,0.30109,0.71198,39.36958,206.0,0.0,Protéger l'existant
+E03106338,Savanes,Kpendjal-Ouest,Kpendjal,Tambonga,rural,8108.7615,40.64417,0.0,0.15394,0.49372,0.0,0.15394,0.8824,40.47562,192.0,0.0,"Créer, conception anti-inondation"
+E03106339,Savanes,Kpendjal-Ouest,Kpendjal,Namoundjoga,rural,9661.3825,87.7125,0.0,0.20414,0.53019,0.02061,0.20414,0.81266,41.9557,167.0,0.0,"Créer, conception anti-inondation"
+E03106340,Savanes,Kpendjal-Ouest,Kpendjal,Pogno,rural,19484.47875,141.60043,0.0,0.51255,0.38764,0.0,0.51255,0.95213,44.79906,124.0,0.0,Protéger l'existant
+E04109341,Savanes,Oti,Oti,Mango,rural,46142.328,368.26651,0.01721,0.9358,0.39829,0.0,0.9358,0.88932,52.43415,50.0,13.22,Protéger l'existant
+E04109342,Savanes,Oti,Oti,Sadori,rural,8584.756,130.5918,0.0,0.91944,0.32123,0.02302,0.91944,0.90549,49.80813,70.0,6.26,Protéger l'existant
+E04109343,Savanes,Oti,Oti,Faré,rural,4530.68,59.62437,0.0,0.92777,0.14386,0.0,0.92777,0.85607,41.43138,179.0,0.14,Protéger l'existant
+E04110344,Savanes,Oti,Oti,Barkoissi,rural,38451.33924,91.05222,0.0,0.81318,0.73296,0.97769,0.81318,0.90179,83.17142,1.0,100.0,"Créer, conception anti-inondation"
+E04110345,Savanes,Oti,Oti,Nagbéni,rural,24676.7785,352.68952,0.0,0.77826,0.72539,0.16897,0.77826,0.85653,65.09089,6.0,94.8,"Créer, conception anti-inondation"
+E04110346,Savanes,Oti,Oti,Tchanaga,rural,6490.052,237.35166,0.0,0.89759,0.44737,0.0,0.89759,0.97753,55.39717,38.0,24.1,"Créer, conception anti-inondation"
+E04110347,Savanes,Oti,Oti,Galangashie,rural,13586.156,390.96761,0.0,0.84547,0.22818,0.11276,0.84547,0.88748,46.04121,109.0,0.38,Protéger l'existant
+E05107348,Savanes,Oti-Sud,Oti,Sagbiebou,rural,12685.904,206.68257,0.0,0.66483,0.32941,0.0,0.66483,1.0,46.47301,103.0,0.04,Protéger l'existant
+E05107349,Savanes,Oti-Sud,Oti,Tchamonga,rural,25849.078,667.89899,0.0,0.9314,0.44648,0.05857,0.9314,0.93874,56.43328,32.0,30.12,"Créer, conception anti-inondation"
+E05107350,Savanes,Oti-Sud,Oti,Mogou,rural,16910.616,283.40543,0.0,0.69946,0.27374,0.0,0.69946,0.87501,42.43907,159.0,0.0,Protéger l'existant
+E05107351,Savanes,Oti-Sud,Oti,Gando,rural,27533.4315,367.94265,0.0,0.48939,0.31533,0.0,0.48939,0.86808,39.76253,199.0,0.0,Protéger l'existant
+E05108352,Savanes,Oti-Sud,Oti,Kountoire,rural,15218.45519,468.5349,0.0,0.4858,0.62477,0.0,0.4858,0.88979,52.50263,49.0,0.0,"Créer, conception anti-inondation"
+E05108353,Savanes,Oti-Sud,Oti,Koumongou,rural,10867.748,186.40347,0.0,0.72444,0.55468,0.00328,0.72444,0.88701,54.48199,39.0,3.22,"Créer, conception anti-inondation"
+E05108354,Savanes,Oti-Sud,Oti,Nali,rural,9649.76,184.05368,0.0,0.78509,0.24136,0.0,0.78509,0.90225,43.40141,147.0,0.02,Protéger l'existant
+E06108355,Savanes,Oti-Sud,Oti,Takpamba,rural,11565.46604,230.33077,0.0,0.52682,0.40293,0.05102,0.52682,0.81682,44.01046,137.0,0.0,Protéger l'existant
+E06111356,Savanes,Tandjoaré,Tandjoaré,Loko,rural,7994.01377,56.06881,0.0,0.37462,0.45754,0.0,0.37462,0.76047,41.00368,188.0,0.0,Protéger l'existant
+E06111357,Savanes,Tandjoaré,Tandjoaré,Pligou,rural,9160.59727,40.04411,0.0,0.33607,0.51911,0.0,0.33607,0.76047,42.69525,157.0,0.0,Protéger l'existant
+E06111358,Savanes,Tandjoaré,Tandjoaré,Bombouaka,rural,10488.57115,48.74206,0.0,0.29382,0.54729,0.0,0.29382,0.77525,43.27315,151.0,0.0,"Créer, conception anti-inondation"
+E06111359,Savanes,Tandjoaré,Tandjoaré,Goundoga,rural,5083.8615,21.31719,0.0,0.24832,0.39654,0.0,0.24832,0.7928,36.68395,241.0,0.0,Protéger l'existant
+E06111360,Savanes,Tandjoaré,Tandjoaré,Bogou,rural,16250.28085,50.61678,0.0,0.14036,0.63843,0.0,0.14036,0.77479,43.84026,141.0,0.0,"Créer, conception standard"
+E06111361,Savanes,Tandjoaré,Tandjoaré,Nandoga,rural,6561.57058,37.28743,0.0,0.05256,0.44965,0.0,0.05256,0.70829,33.20298,277.0,0.0,Surveiller
+E06111362,Savanes,Tandjoaré,Tandjoaré,Boulogou,rural,7831.54119,48.04947,0.0,0.27386,0.48648,0.28933,0.27386,0.70367,44.79632,126.0,0.0,"Créer, conception anti-inondation"
+E06111363,Savanes,Tandjoaré,Tandjoaré,Tamongue,rural,25918.68113,151.76756,0.0,0.63734,0.40059,0.0,0.63734,0.78264,44.42315,132.0,0.0,Protéger l'existant
+E06112364,Savanes,Tandjoaré,Tandjoaré,Bagou,rural,3249.15237,50.81347,0.0,0.13026,0.30335,0.0,0.13026,0.7457,29.65297,304.0,0.0,Surveiller
+E06112365,Savanes,Tandjoaré,Tandjoaré,Nano,rural,15518.35849,56.62453,0.0,0.50646,0.62334,0.0,0.50646,0.83945,51.85176,51.0,0.0,"Créer, conception anti-inondation"
+E06112366,Savanes,Tandjoaré,Tandjoaré,Sissiak,rural,21951.20743,111.59865,0.0,0.42404,0.67089,0.0,0.42404,0.82005,51.71726,55.0,0.0,"Créer, conception anti-inondation"
+E06112367,Savanes,Tandjoaré,Tandjoaré,Tampialime,rural,11006.49742,84.49343,0.0,0.36484,0.22289,0.0,0.36484,0.79373,32.08686,287.0,0.0,Protéger l'existant
+E06112368,Savanes,Tandjoaré,Tandjoaré,Mamproug,rural,7093.16016,62.50308,0.0,0.15479,0.46587,0.0,0.15479,0.67919,35.31433,263.0,0.0,Protéger l'existant
+E06112369,Savanes,Tandjoaré,Tandjoaré,Doukpergou,rural,7683.92293,70.30787,0.0,0.04173,0.19394,0.0,0.04173,0.71937,22.97969,349.0,0.0,Surveiller
+E06112370,Savanes,Tandjoaré,Tandjoaré,Sangou,rural,4302.68124,18.00041,0.0,0.08942,0.13312,0.0,0.08942,0.73969,21.90686,352.0,0.0,Surveiller
+E06112371,Savanes,Tandjoaré,Tandjoaré,Lokpano,rural,8343.81918,97.50917,0.0,0.0704,0.42703,0.0,0.0704,0.69489,32.38712,284.0,0.0,Surveiller
+E07113372,Savanes,Tône,Tône,Poissongui,rural,7223.48227,32.58884,0.0,0.23181,0.32537,0.03649,0.23181,0.74662,33.31316,276.0,0.0,Protéger l'existant
+E07113373,Savanes,Tône,Tône,Kourientre,rural,11143.93056,47.55039,0.0,0.47654,0.30976,0.08415,0.47654,0.8339,40.28248,195.0,0.0,Protéger l'existant
+E07113374,Savanes,Tône,Tône,Dapaong,urbain,154758.80745,221.37501,0.12379,0.40289,0.98063,0.09942,0.40289,0.88424,66.95632,,,
+E07113375,Savanes,Tône,Tône,Toaga,rural,15690.87287,55.37461,0.0,0.34593,0.63114,0.0,0.34593,0.77941,47.75233,92.0,0.0,"Créer, conception anti-inondation"
+E07113376,Savanes,Tône,Tône,Natigou,rural,7583.76613,26.4969,0.0,0.26122,0.47979,0.0,0.26122,0.76555,39.72692,201.0,0.0,Protéger l'existant
+E07113377,Savanes,Tône,Tône,Pana,rural,13857.07926,78.78396,0.0,0.25104,0.60527,0.0,0.25104,0.79603,45.15218,121.0,0.0,"Créer, conception anti-inondation"
+E07113378,Savanes,Tône,Tône,Bidjenga,rural,8986.88875,63.77533,0.0,0.1788,0.51513,0.0,0.1788,0.89256,42.03209,166.0,0.0,"Créer, conception anti-inondation"
+E07114379,Savanes,Tône,Tône,Nanergou,rural,12015.20857,45.73204,0.0,0.33198,0.36522,0.0,0.33198,0.89117,39.07203,211.0,0.0,Protéger l'existant
+E07114380,Savanes,Tône,Tône,Namaré,rural,11800.12186,42.30987,0.0,0.42714,0.22798,0.0283,0.42714,0.80527,34.33364,269.0,0.0,Protéger l'existant
+E07114381,Savanes,Tône,Tône,Naki-Ouest,rural,29006.82823,128.36645,0.0,0.42377,0.40405,0.09283,0.42377,0.81497,42.79329,155.0,0.0,Protéger l'existant
+E07115382,Savanes,Tône,Tône,Nioukpourma,rural,17130.05954,59.15621,0.0,0.29077,0.51286,0.0957,0.29077,0.89856,46.21478,106.0,0.0,"Créer, conception anti-inondation"
+E07115383,Savanes,Tône,Tône,Tami,rural,27285.24694,104.38264,0.0,0.3723,0.37889,0.0,0.3723,0.84822,39.56603,202.0,0.0,Protéger l'existant
+E07115384,Savanes,Tône,Tône,Lotogou,rural,14368.99773,51.23834,0.0,0.23566,0.20911,0.0,0.23566,0.76186,28.31494,320.0,0.0,Protéger l'existant
+E07115385,Savanes,Tône,Tône,Warkambou,rural,7144.53384,27.1047,0.0,0.36036,0.20298,0.0,0.36036,0.78634,31.05299,293.0,0.0,Protéger l'existant
+E07116386,Savanes,Tône,Tône,Louanga,rural,11372.38809,72.0697,0.0,0.16933,0.56413,0.0331,0.16933,0.81128,42.83931,154.0,0.0,"Créer, conception anti-inondation"
+E07116387,Savanes,Tône,Tône,Kantindi,rural,10966.78935,31.92077,0.0,0.37263,0.55657,0.0,0.37263,0.80897,45.89472,111.0,0.0,"Créer, conception anti-inondation"
+E07116388,Savanes,Tône,Tône,Sanfatoute,rural,9150.5183,43.96914,0.0,0.2222,0.37459,0.0,0.2222,0.79881,35.40387,259.0,0.0,Protéger l'existant
+E07116389,Savanes,Tône,Tône,Korbongou,rural,47598.91118,172.92722,0.0,0.24749,0.52712,0.0,0.24749,0.86208,43.27605,150.0,0.0,"Créer, conception anti-inondation"

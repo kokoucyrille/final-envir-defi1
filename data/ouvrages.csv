@@ -1,0 +1,285 @@
+ouvrage_id,source,usage,potable,nom,region,prefecture,canton_id,canton,precision,longitude,latitude,H,zone_sensible,voisins,IRIO,annee_fin,fragilite,priorite_maintenance,recul_12m,etat
+TDE-01,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01001001,Agoè-Nyivé,point,1.20079,6.20631,0.90557,True,23,37.32299,,,,False,Réseau TdE
+TDE-02,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01001001,Agoè-Nyivé,point,1.20151,6.20825,0.68141,False,23,33.9472,,,,False,Réseau TdE
+TDE-03,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01001001,Agoè-Nyivé,point,1.20243,6.20802,0.78964,True,23,35.65701,,,,False,Réseau TdE
+TDE-04,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01001001,Agoè-Nyivé,point,1.20367,6.2075,0.90661,True,23,37.33726,,,,False,Réseau TdE
+TDE-05,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01001001,Agoè-Nyivé,point,1.20143,6.2083,0.68141,False,23,33.9472,,,,False,Réseau TdE
+TDE-06,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01001001,Agoè-Nyivé,point,1.2054,6.20774,0.90865,True,22,37.5428,,,,False,Réseau TdE
+TDE-07,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01001001,Agoè-Nyivé,point,1.20164,6.207,0.90663,True,23,37.33754,,,,False,Réseau TdE
+TDE-08,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01001001,Agoè-Nyivé,point,1.20204,6.20733,0.90591,True,23,37.32762,,,,False,Réseau TdE
+TDE-09,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01001001,Agoè-Nyivé,point,1.20123,6.20672,0.90591,True,23,37.32762,,,,False,Réseau TdE
+TDE-10,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01001001,Agoè-Nyivé,point,1.18421,6.21621,0.64257,False,23,33.28964,,,,False,Réseau TdE
+TDE-11,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01001001,Agoè-Nyivé,point,1.18979,6.21091,0.74483,False,23,34.96939,,,,False,Réseau TdE
+TDE-12,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01001001,Agoè-Nyivé,point,1.21861,6.24058,0.90319,True,20,37.86623,,,,False,Réseau TdE
+TDE-13,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01001001,Agoè-Nyivé,point,1.18271,6.21202,0.6672,False,22,33.86972,,,,False,Réseau TdE
+TDE-14,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01001001,Agoè-Nyivé,point,1.18268,6.21194,0.6672,False,22,33.86972,,,,False,Réseau TdE
+TDE-15,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01001001,Agoè-Nyivé,point,1.17653,6.2215,0.77623,True,21,35.80445,,,,False,Réseau TdE
+TDE-16,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01001001,Agoè-Nyivé,point,1.2103,6.243,0.71225,False,27,33.90275,,,,False,Réseau TdE
+TDE-17,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01001001,Agoè-Nyivé,point,1.22311,6.22818,0.62858,False,21,33.37285,,,,False,Réseau TdE
+TDE-18,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01001001,Agoè-Nyivé,point,1.20047,6.20698,0.90543,True,23,37.32103,,,,False,Réseau TdE
+TDE-19,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01001001,Agoè-Nyivé,point,1.2004,6.20758,0.89466,True,23,37.17252,,,,False,Réseau TdE
+TDE-20,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01002002,Légbassito,point,1.15612,6.2731,0.46549,False,3,45.29403,,,,False,Réseau TdE
+TDE-21,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01002002,Légbassito,point,1.16208,6.29845,0.67827,False,4,50.07903,,,,False,Réseau TdE
+TDE-22,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01002002,Légbassito,point,1.16483,6.30298,0.66566,False,5,48.88799,,,,False,Réseau TdE
+TDE-23,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01003003,Vakpossito,point,1.17703,6.21339,0.69733,False,21,23.76226,,,,False,Réseau TdE
+TDE-24,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01003003,Vakpossito,point,1.17369,6.2185,0.79372,True,21,24.81014,,,,False,Réseau TdE
+TDE-25,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01003003,Vakpossito,point,1.17369,6.21859,0.79372,True,21,24.81014,,,,False,Réseau TdE
+TDE-26,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01003003,Vakpossito,point,1.17899,6.2174,0.67724,False,21,23.5318,,,,False,Réseau TdE
+TDE-27,TdE,Réseau TdE,True,Forage (nom inconnu),Maritime,Agoè-Nyivé,A01003003,Vakpossito,point,1.16083,6.21826,0.78183,True,19,25.42656,,,,False,Réseau TdE
+TDE-28,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01004004,Togblekope,point,1.20935,6.26266,0.91776,True,8,59.49786,,,,False,Réseau TdE
+TDE-29,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01004004,Togblekope,point,1.22029,6.26363,0.94477,True,7,60.49825,,,,False,Réseau TdE
+TDE-30,TdE,Réseau TdE,True,Château de Dikame,Maritime,Agoè-Nyivé,A01004004,Togblekope,point,1.23272,6.24479,0.92329,True,7,60.03631,,,,False,Réseau TdE
+TDE-31,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01004004,Togblekope,point,1.21181,6.27798,0.74741,False,9,55.2457,,,,False,Réseau TdE
+TDE-32,TdE,Réseau TdE,True,Château de Fidokpui,Maritime,Agoè-Nyivé,A01004004,Togblekope,point,1.22365,6.26186,0.95341,True,7,60.682,,,,False,Réseau TdE
+TDE-33,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01004004,Togblekope,point,1.18202,6.29259,0.88496,True,8,58.78058,,,,False,Réseau TdE
+TDE-34,TdE,Réseau TdE,True,Forage B'16Bis,Maritime,Agoè-Nyivé,A01006006,Adétikopé,point,1.2072,6.31472,0.91452,True,7,49.7183,,,,False,Réseau TdE
+TDE-35,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01006006,Adétikopé,point,1.2135,6.34477,0.71135,False,5,46.53834,,,,False,Réseau TdE
+TDE-36,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01006006,Adétikopé,point,1.21092,6.32395,0.68028,False,5,45.85073,,,,False,Réseau TdE
+TDE-37,TdE,Réseau TdE,True,Forage C'10,Maritime,Agoè-Nyivé,A01006006,Adétikopé,point,1.21931,6.32285,0.60886,False,4,44.78602,,,,False,Réseau TdE
+TDE-38,TdE,Réseau TdE,True,Forage,Maritime,Agoè-Nyivé,A01006006,Adétikopé,point,1.19735,6.31637,0.87984,True,8,48.78331,,,,False,Réseau TdE
+TDE-39,TdE,Réseau TdE,True,Forage Massekope,Maritime,Vo,A06022038,Vogan,point,1.5386,6.36603,0.94301,True,1,55.48345,,,,False,Réseau TdE
+TDE-40,TdE,Réseau TdE,True,Forage,Maritime,Vo,A06022038,Vogan,point,1.51053,6.28546,0.85002,True,0,60.17215,,,,False,Réseau TdE
+TDE-41,TdE,Réseau TdE,True,Forage,Maritime,Vo,A06022038,Vogan,point,1.45686,6.33326,0.95323,True,0,62.515,,,,False,Réseau TdE
+TDE-42,TdE,Réseau TdE,True,Forage de Kpessou,Maritime,Bas-Mono,A03009015,Kpétsou,point,1.58385,6.5238,0.60673,False,0,48.88371,,,,False,Réseau TdE
+TDE-43,TdE,Réseau TdE,True,Forage (nom inconnu),Maritime,Vo,A06022039,Vo-Koutimé,point,1.58559,6.33484,0.82094,True,1,51.45674,,,,False,Réseau TdE
+TDE-44,TdE,Réseau TdE,True,Forage (nom inconnu),Maritime,Vo,A06022039,Vo-Koutimé,point,1.60586,6.37892,0.84861,True,0,58.37492,,,,False,Réseau TdE
+TDE-45,TdE,Réseau TdE,True,Forage (nom inconnu),Maritime,Vo,A06022039,Vo-Koutimé,point,1.55241,6.35256,0.93347,True,2,51.12466,,,,False,Réseau TdE
+TDE-46,TdE,Réseau TdE,True,Forage,Maritime,Vo,A06023040,Togoville,point,1.51833,6.24024,0.7938,True,2,49.71103,,,,False,Réseau TdE
+TDE-47,TdE,Réseau TdE,True,Forage (nom inconnu),Maritime,Vo,A06023040,Togoville,point,1.47573,6.24023,0.8468,True,2,50.79375,,,,False,Réseau TdE
+TDE-48,TdE,Réseau TdE,True,Forage de Saint Jean de Dieu,Maritime,Bas-Mono,A03009017,Afagnangan,point,1.63085,6.49491,0.67667,False,0,70.81469,,,,False,Réseau TdE
+TDE-49,TdE,Réseau TdE,True,Forage du Château de Agbetiko,Maritime,Bas-Mono,A03010020,Agome-Glozou,point,1.68799,6.49602,0.73666,False,0,52.78344,,,,False,Réseau TdE
+TDE-50,TdE,Réseau TdE,True,Forage (nom inconnu),Maritime,Vo,A06024042,Dagbati,point,1.49218,6.42978,0.82783,True,0,54.00989,,,,False,Réseau TdE
+TDE-51,TdE,Réseau TdE,True,Forage (nom inconnu),Maritime,Vo,A06024043,Dzrékpo,point,1.56677,6.45443,0.73045,False,0,55.94504,,,,False,Réseau TdE
+TDE-52,TdE,Réseau TdE,True,Forage de Lankouvi,Maritime,Golfe,A04017028,Aflao-Sagbado,point,1.12629,6.17879,0.73161,False,1,65.7758,,,,False,Réseau TdE
+TDE-53,TdE,Réseau TdE,True,Forage de Kleme,Maritime,Golfe,A04017028,Aflao-Sagbado,point,1.11123,6.21212,0.65798,False,1,63.49084,,,,False,Réseau TdE
+TDE-54,TdE,Réseau TdE,True,Forage de Aklakou,Maritime,Lacs,A05019032,Aklakou,point,1.70652,6.3318,0.70468,False,0,54.27562,,,,False,Réseau TdE
+TDE-55,TdE,Réseau TdE,True,Forage de Attoeta,Maritime,Lacs,A05021036,Fiata,point,1.66341,6.30143,0.74882,False,1,48.75757,,,,False,Réseau TdE
+TDE-56,TdE,Réseau TdE,True,Forage de Fiata,Maritime,Lacs,A05021037,Ganavé,point,1.63424,6.3272,0.81947,True,1,51.15475,,,,False,Réseau TdE
+TDE-57,TdE,Réseau TdE,True,Forage,Maritime,Zio,A08029066,Dalavé,point,1.23862,6.36418,0.74521,False,2,51.36775,,,,False,Réseau TdE
+TDE-58,TdE,Réseau TdE,True,Forage,Maritime,Zio,A08029066,Dalavé,point,1.25959,6.37832,0.74845,False,2,51.4422,,,,False,Réseau TdE
+TDE-59,TdE,Réseau TdE,True,Forage,Maritime,Zio,A08029067,Gbatopé,point,1.30686,6.40604,0.79576,True,5,39.80768,,,,False,Réseau TdE
+TDE-60,TdE,Réseau TdE,True,Forage,Maritime,Zio,A08029067,Gbatopé,point,1.31049,6.42414,0.69785,False,5,38.10305,,,,False,Réseau TdE
+TDE-61,TdE,Réseau TdE,True,Forage,Maritime,Zio,A08029067,Gbatopé,point,1.30231,6.41805,0.70496,False,5,38.23194,,,,False,Réseau TdE
+TDE-62,TdE,Réseau TdE,True,Forage,Maritime,Zio,A08029067,Gbatopé,point,1.3106,6.42417,0.69785,False,5,38.10305,,,,False,Réseau TdE
+TDE-63,TdE,Réseau TdE,True,Forage,Maritime,Zio,A08029067,Gbatopé,point,1.31051,6.42413,0.69785,False,5,38.10305,,,,False,Réseau TdE
+TDE-64,TdE,Réseau TdE,True,Forage,Maritime,Zio,A08029067,Gbatopé,point,1.2934,6.40355,0.82763,True,6,39.99479,,,,False,Réseau TdE
+TDE-65,TdE,Réseau TdE,True,Larini,Centrale,Tchamba,C04073228,Tchamba,point,1.41094,9.03354,0.11359,False,0,30.40086,,,,False,Réseau TdE
+TDE-66,TdE,Réseau TdE,True,Forage de Kpeme,Maritime,Lacs,A05020034,Agbodrafo,point,1.51378,6.22378,0.76637,True,2,64.73055,,,,False,Réseau TdE
+TDE-67,TdE,Réseau TdE,True,Forage de Château d'Eau,Plateaux,Haho,B07050138,Wahala,point,1.16557,7.17857,0.75898,True,0,51.48668,,,,False,Réseau TdE
+COSO-584,COSO,Centre communautaire,True,ALEGBA,Centrale,Tchamba,C04075231,Balanka,point,1.60696,8.82406,0.13742,False,1,26.44309,2024,0.0,13.22154,True,Remis à la communauté
+COSO-585,COSO,Communauté,True,ATONTOMI,Centrale,Tchamba,C04075231,Balanka,point,1.57722,8.88802,0.23007,False,0,34.93019,2023,0.0,17.46509,True,Remis à la communauté
+COSO-587,COSO,Communauté,True,BELAGNI,Centrale,Tchamba,C04075231,Balanka,point,1.61491,8.91837,0.27777,False,0,37.19432,2024,0.5,43.59716,True,"Réceptionné, à remettre"
+COSO-590,COSO,École,True,AGBANSIKITI,Centrale,Tchamba,C04075233,Kaboli,point,1.61975,8.6915,0.17825,False,3,24.85243,2023,0.25,24.92622,True,Remis à la communauté
+COSO-591,COSO,Communauté,True,ATAFA 2,Centrale,Tchamba,C04075233,Kaboli,point,1.56357,8.69449,0.29153,False,2,29.96744,2023,0.25,27.48372,True,"Réceptionné, à remettre"
+COSO-593,COSO,École,True,BOLEA,Centrale,Tchamba,C04075233,Kaboli,point,1.61265,8.52862,0.08979,False,2,20.23808,2024,0.25,22.61904,True,Remis à la communauté
+COSO-595,COSO,École,True,DOGODE,Centrale,Tchamba,C04075233,Kaboli,point,1.63092,8.78675,0.07485,False,4,18.33897,2024,0.25,21.66948,True,Remis à la communauté
+COSO-598,COSO,Communauté,True,KALA 2,Centrale,Tchamba,C04075233,Kaboli,point,1.60421,8.67359,0.27809,False,3,28.82401,2024,0.0,14.41201,True,Remis à la communauté
+COSO-602,COSO,École,True,LAKABA,Centrale,Tchamba,C04075233,Kaboli,canton,1.58213,8.57454,0.34603,False,9,29.60132,2023,0.0,14.80066,True,Remis à la communauté
+COSO-603,COSO,Communauté,True,ODORIN,Centrale,Tchamba,C04075233,Kaboli,point,1.61695,8.59461,0.09936,False,2,20.93283,2024,0.0,10.46642,True,Remis à la communauté
+COSO-605,COSO,École,True,SAMAI,Centrale,Tchamba,C04075233,Kaboli,canton,1.58213,8.57454,0.34603,False,9,29.60132,2024,0.5,39.80066,True,"Réceptionné, à remettre"
+COSO-607,COSO,Centre communautaire,True,SOLIMBIA,Centrale,Tchamba,C04075233,Kaboli,point,1.61762,8.76461,0.149,False,3,23.41129,2023,0.25,24.20565,True,Remis à la communauté
+COSO-611,COSO,École,True,ASSERE,Kara,Binah,D03087268,Pagouda,point,1.29819,9.79985,0.40557,False,1,37.7618,2023,0.0,18.8809,True,Remis à la communauté
+COSO-615,COSO,Centre communautaire,True,KAGNISSI,Kara,Binah,D03087268,Pagouda,point,1.31247,9.76386,0.33635,False,4,32.51705,2024,0.0,16.25853,True,Remis à la communauté
+COSO-617,COSO,École,True,KAWA,Kara,Binah,D03087268,Pagouda,point,1.30799,9.73982,0.70953,False,4,41.70318,2023,0.0,20.85159,True,Remis à la communauté
+COSO-619,COSO,École,True,KPANAHORE,Kara,Binah,D03087268,Pagouda,point,1.33141,9.75361,0.244,False,4,29.21744,2023,0.0,14.60872,True,Remis à la communauté
+COSO-622,COSO,École,True,SOMSIA,Kara,Binah,D03087268,Pagouda,point,1.31856,9.7107,0.52885,False,3,38.42911,2023,0.0,19.21456,True,Remis à la communauté
+COSO-625,COSO,École,True,WAZE,Kara,Binah,D03087268,Pagouda,point,1.32082,9.74476,0.20505,False,4,27.57207,2024,0.0,13.78603,True,Remis à la communauté
+COSO-627,COSO,Communauté,True,ASSIMA,Kara,Binah,D03088270,Kétao,canton,1.3145,9.64543,0.6123,False,6,42.01115,2024,0.0,21.00557,True,Remis à la communauté
+COSO-628,COSO,Communauté,True,BOMWAÏ,Kara,Binah,D03088270,Kétao,canton,1.3145,9.64543,0.6123,False,6,42.01115,2023,0.0,21.00557,True,Remis à la communauté
+COSO-631,COSO,Communauté,True,KADJANGA,Kara,Binah,D03088270,Kétao,canton,1.3145,9.64543,0.6123,False,6,42.01115,2023,0.0,21.00557,True,Remis à la communauté
+COSO-635,COSO,Centre communautaire,True,TERODA,Kara,Binah,D03088270,Kétao,canton,1.3145,9.64543,0.6123,False,6,42.01115,2023,0.0,21.00557,True,Remis à la communauté
+COSO-636,COSO,Communauté,True,TERODA,Kara,Binah,D03088270,Kétao,canton,1.3145,9.64543,0.6123,False,6,42.01115,2023,0.0,21.00557,True,Remis à la communauté
+COSO-639,COSO,Centre communautaire,True,BOADE CENTRE,Savanes,Cinkassé,E01101324,Boadé,canton,-0.08125,11.13748,0.51469,False,29,40.26202,2023,0.25,32.63101,True,Remis à la communauté
+COSO-640,COSO,Communauté,True,GANGA 1,Savanes,Cinkassé,E01101324,Boadé,canton,0.04811,11.09044,0.51469,False,29,40.26202,2023,0.25,32.63101,True,Remis à la communauté
+COSO-641,COSO,Communauté,True,GANGA 2,Savanes,Cinkassé,E01101324,Boadé,canton,0.04811,11.09044,0.51469,False,29,40.26202,2023,0.25,32.63101,True,Remis à la communauté
+COSO-643,COSO,Communauté,True,KASSOU 2,Savanes,Cinkassé,E01101324,Boadé,canton,0.04811,11.09044,0.51469,False,29,40.26202,2023,0.25,32.63101,True,Remis à la communauté
+COSO-646,COSO,Communauté,True,KORENZOAGA 2,Savanes,Cinkassé,E01101324,Boadé,canton,0.04811,11.09044,0.51469,False,29,40.26202,2023,0.25,32.63101,True,Remis à la communauté
+COSO-647,COSO,Communauté,True,NAPOGO,Savanes,Cinkassé,E01101324,Boadé,point,-0.08183,11.10989,0.51161,False,27,40.2217,2023,0.25,32.61085,True,Remis à la communauté
+COSO-648,COSO,Communauté,True,SANDOGO,Savanes,Cinkassé,E01101324,Boadé,point,-0.06727,11.09981,0.31687,False,25,34.32496,2023,0.25,29.66248,True,Remis à la communauté
+COSO-649,COSO,Communauté,True,WOURI-WOURI,Savanes,Cinkassé,E01101324,Boadé,point,-0.03386,11.11663,0.54904,False,21,41.34736,2023,0.25,33.17368,True,Remis à la communauté
+COSO-650,COSO,Communauté,True,ZAMISSI,Savanes,Cinkassé,E01101324,Boadé,point,-0.06676,11.08966,0.5305,False,24,40.78404,2023,0.25,32.89202,True,Remis à la communauté
+COSO-651,COSO,Communauté,True,ZINTANGO,Savanes,Cinkassé,E01101324,Boadé,point,-0.08592,11.12581,0.66271,False,27,43.8452,2023,0.25,34.4226,True,Remis à la communauté
+COSO-652,COSO,Communauté,True,BARGOUNDE,Savanes,Cinkassé,E01101324,Boadé,point,0.01543,11.08185,0.40241,False,24,37.19508,2023,0.25,31.09754,True,Remis à la communauté
+COSO-653,COSO,Communauté,True,BOUSSANGA 1,Savanes,Cinkassé,E01101324,Boadé,canton,0.04811,11.09044,0.51469,False,29,40.26202,2023,0.25,32.63101,True,Remis à la communauté
+COSO-656,COSO,Communauté,True,GOYAMBA 1,Savanes,Cinkassé,E01101324,Boadé,canton,0.04811,11.09044,0.51469,False,29,40.26202,2023,0.75,57.63101,True,"Réceptionné, à remettre"
+COSO-657,COSO,Communauté,True,GOYAMBA 2,Savanes,Cinkassé,E01101324,Boadé,canton,0.04811,11.09044,0.51469,False,29,40.26202,2023,0.25,32.63101,True,Remis à la communauté
+COSO-658,COSO,Communauté,True,KALYADA,Savanes,Cinkassé,E01101324,Boadé,canton,0.04811,11.09044,0.51469,False,29,40.26202,2023,0.0,20.13101,True,Remis à la communauté
+COSO-659,COSO,Communauté,True,KODAGO,Savanes,Cinkassé,E01101324,Boadé,point,0.04231,11.10398,0.37643,False,24,36.37662,2023,0.0,18.18831,True,Remis à la communauté
+COSO-661,COSO,Communauté,True,KOMOULOGOU 2,Savanes,Cinkassé,E01101324,Boadé,canton,0.04811,11.09044,0.51469,False,29,40.26202,2025,0.75,57.63101,False,"Réceptionné, à remettre"
+COSO-662,COSO,Communauté,True,KOWONGO,Savanes,Cinkassé,E01101324,Boadé,canton,0.04811,11.09044,0.51469,False,29,40.26202,2023,0.25,32.63101,True,Remis à la communauté
+COSO-663,COSO,Communauté,True,KPALBIAGA 1,Savanes,Cinkassé,E01101324,Boadé,canton,0.04811,11.09044,0.51469,False,29,40.26202,2023,0.0,20.13101,True,Remis à la communauté
+COSO-664,COSO,Communauté,True,KPALBIAGA 2,Savanes,Cinkassé,E01101324,Boadé,canton,0.04811,11.09044,0.51469,False,29,40.26202,2023,0.25,32.63101,True,Remis à la communauté
+COSO-667,COSO,Communauté,True,NONLEDE,Savanes,Cinkassé,E01101324,Boadé,canton,0.04811,11.09044,0.51469,False,29,40.26202,2023,0.0,20.13101,True,Remis à la communauté
+COSO-668,COSO,Communauté,True,PIZOSGO 1,Savanes,Cinkassé,E01101324,Boadé,canton,0.04811,11.09044,0.51469,False,29,40.26202,2023,0.5,45.13101,True,"Réceptionné, à remettre"
+COSO-671,COSO,Communauté,True,POGOYOGO 2,Savanes,Cinkassé,E01101324,Boadé,canton,0.04811,11.09044,0.51469,False,29,40.26202,2023,0.25,32.63101,True,Remis à la communauté
+COSO-673,COSO,Communauté,True,SIAMBIN,Savanes,Cinkassé,E01101324,Boadé,canton,0.04811,11.09044,0.51469,False,29,40.26202,2024,0.5,45.13101,True,Remis à la communauté
+COSO-676,COSO,Communauté,True,SAYODE,Savanes,Cinkassé,E01101324,Boadé,point,0.01959,11.07053,0.522,False,24,40.56502,2023,0.25,32.78251,True,Remis à la communauté
+COSO-677,COSO,Communauté,True,TIMANGA (CINKASSE),Savanes,Cinkassé,E01101324,Boadé,point,0.03196,11.08367,0.50777,False,24,40.19306,2023,0.0,20.09653,True,Remis à la communauté
+COSO-679,COSO,Communauté,True,WOMNOGO,Savanes,Cinkassé,E01101324,Boadé,canton,0.04811,11.09044,0.51469,False,29,40.26202,2023,0.0,20.13101,True,Remis à la communauté
+COSO-680,COSO,Communauté,True,YIEGOU (CINKASSE),Savanes,Cinkassé,E01101324,Boadé,point,0.03673,11.09819,0.33299,False,24,34.91967,2023,0.25,29.95983,True,Remis à la communauté
+COSO-682,COSO,Maraîchage,False,BINGOULA,Savanes,Cinkassé,E01101323,Noaga,point,-0.08125,11.11767,0.72797,False,8,40.2198,2023,0.25,32.6099,True,Remis à la communauté
+COSO-683,COSO,Maraîchage,False,GANGA,Savanes,Cinkassé,E01101323,Noaga,canton,-0.07682,11.09506,0.60655,False,1,42.34573,2024,0.25,33.67286,True,Remis à la communauté
+COSO-685,COSO,Centre communautaire,True,GNOAGA CENTRE,Savanes,Cinkassé,E01101323,Noaga,point,-0.10362,11.10546,0.85415,True,8,42.42085,2023,0.5,46.21043,True,Remis à la communauté
+COSO-688,COSO,Maraîchage,False,YOUMAKOU,Savanes,Cinkassé,E01101323,Noaga,point,-0.10443,11.0993,0.88098,True,9,42.69622,2023,0.25,33.84811,True,Remis à la communauté
+COSO-691,COSO,Communauté,True,KOKNOGO,Savanes,Cinkassé,E01101322,Gouloungoussi,canton,-0.11804,11.11637,0.60197,False,6,39.8123,2023,0.0,19.90615,True,Remis à la communauté
+COSO-693,COSO,Communauté,True,KODINZOAGA,Savanes,Cinkassé,E01101322,Gouloungoussi,canton,-0.11309,11.13924,0.60197,False,6,39.8123,2023,0.25,32.40615,True,Remis à la communauté
+COSO-695,COSO,Centre communautaire,True,KOULTAMSÉ,Savanes,Cinkassé,E01101322,Gouloungoussi,point,-0.11075,11.12509,0.60197,False,9,39.16026,2023,0.5,44.58013,True,Remis à la communauté
+COSO-696,COSO,Communauté,True,LANGANDE,Savanes,Cinkassé,E01101322,Gouloungoussi,canton,-0.11804,11.11637,0.60197,False,6,39.8123,2023,0.0,19.90615,True,Remis à la communauté
+COSO-697,COSO,Communauté,True,SINOGO,Savanes,Cinkassé,E01101322,Gouloungoussi,point,-0.11075,11.12509,0.60197,False,9,39.16026,2023,0.25,32.08013,True,Remis à la communauté
+COSO-698,COSO,Communauté,True,TENNOGO,Savanes,Cinkassé,E01101322,Gouloungoussi,point,-0.11239,11.10644,0.85415,True,10,43.84604,2023,0.0,21.92302,True,Remis à la communauté
+COSO-699,COSO,Communauté,True,ZOUBEKO,Savanes,Cinkassé,E01101322,Gouloungoussi,point,-0.1275,11.11027,0.60197,False,9,39.16026,2023,0.5,44.58013,True,"Réceptionné, à remettre"
+COSO-703,COSO,Maraîchage,False,FONWORGOU,Savanes,Cinkassé,E01102327,Nadjoundi,canton,0.18417,11.01653,0.65148,False,2,44.12488,2024,0.25,34.56244,True,Remis à la communauté
+COSO-706,COSO,Centre communautaire,True,NADJOUNDI CENTRE,Savanes,Cinkassé,E01102327,Nadjoundi,canton,0.18417,11.01653,0.65148,False,1,46.25751,2024,0.5,48.12876,True,Remis à la communauté
+COSO-712,COSO,École,True,TIMANGUE (NADJOUNDI),Savanes,Cinkassé,E01102327,Nadjoundi,canton,0.18417,11.01653,0.65148,False,1,46.25751,2024,0.5,48.12876,True,Remis à la communauté
+COSO-717,COSO,École,True,NAMOUDJOATE 2,Savanes,Cinkassé,E01102329,Sam-Naba,canton,0.12991,11.0631,0.46231,False,1,40.75872,2024,0.5,45.37936,True,Remis à la communauté
+COSO-720,COSO,Centre communautaire,True,PIZOSKO,Savanes,Cinkassé,E01102329,Sam-Naba,canton,0.12991,11.0631,0.46231,False,1,40.75872,2024,0.5,45.37936,True,Remis à la communauté
+COSO-722,COSO,Maraîchage,False,WAMBAGOU,Savanes,Cinkassé,E01102329,Sam-Naba,canton,0.12991,11.0631,0.46231,False,2,38.88176,2024,0.25,31.94088,True,Remis à la communauté
+COSO-723,COSO,Communauté,True,DATOULONTE (TIMBOU),Savanes,Cinkassé,E01102328,Timbou,point,0.14147,10.98996,0.62036,False,15,42.28141,2023,0.25,33.64071,True,Remis à la communauté
+COSO-725,COSO,Communauté,True,DJALOTOUGOU,Savanes,Cinkassé,E01102328,Timbou,canton,0.11949,11.02855,0.58959,False,15,41.57042,2026,1.0,70.78521,False,"Réceptionné, à remettre"
+COSO-727,COSO,Communauté,True,KALAGOU (TIMBOU),Savanes,Cinkassé,E01102328,Timbou,canton,0.11949,11.02855,0.58959,False,15,41.57042,2023,0.25,33.28521,True,Remis à la communauté
+COSO-728,COSO,Communauté,True,KALKANTINDE,Savanes,Cinkassé,E01102328,Timbou,canton,0.11949,11.02855,0.58959,False,15,41.57042,2023,0.25,33.28521,True,Remis à la communauté
+COSO-730,COSO,École,True,KPALMATONGUE CENTRE,Savanes,Cinkassé,E01102328,Timbou,canton,0.11949,11.02855,0.58959,False,15,41.57042,2023,0.5,45.78521,True,Remis à la communauté
+COSO-734,COSO,Communauté,True,NANLONGUE 1,Savanes,Cinkassé,E01102328,Timbou,canton,0.11949,11.02855,0.58959,False,15,41.57042,2023,0.25,33.28521,True,Remis à la communauté
+COSO-735,COSO,Communauté,True,NAMBUITITE TIMBOU,Savanes,Cinkassé,E01102328,Timbou,point,0.0705,11.03337,0.79627,True,14,46.02075,2023,0.25,35.51038,True,Remis à la communauté
+COSO-737,COSO,Communauté,True,NASSABLE 1,Savanes,Cinkassé,E01102328,Timbou,canton,0.11949,11.02855,0.58959,False,15,41.57042,2023,0.25,33.28521,True,Remis à la communauté
+COSO-738,COSO,Communauté,True,PIZOSKE,Savanes,Cinkassé,E01102328,Timbou,canton,0.11949,11.02855,0.58959,False,15,41.57042,2023,0.25,33.28521,True,Remis à la communauté
+COSO-739,COSO,École,True,SAFOBE 1,Savanes,Cinkassé,E01102328,Timbou,canton,0.11949,11.02855,0.58959,False,15,41.57042,2023,0.25,33.28521,True,Remis à la communauté
+COSO-743,COSO,Communauté,True,SOUKOUDOUME FOFANA,Savanes,Cinkassé,E01102328,Timbou,canton,0.11949,11.02855,0.58959,False,15,41.57042,2023,0.25,33.28521,True,Remis à la communauté
+COSO-746,COSO,Communauté,True,TAMONDJOARE 1 (TIMBOU),Savanes,Cinkassé,E01102328,Timbou,canton,0.11949,11.02855,0.58959,False,15,41.57042,2023,0.25,33.28521,True,Remis à la communauté
+COSO-747,COSO,Communauté,True,TCHIMBIANGBONGUE,Savanes,Cinkassé,E01102328,Timbou,canton,0.11949,11.02855,0.58959,False,15,41.57042,2023,0.25,33.28521,True,Remis à la communauté
+COSO-748,COSO,Communauté,True,TIMBOU CENTRE,Savanes,Cinkassé,E01102328,Timbou,canton,0.11949,11.02855,0.58959,False,15,41.57042,2023,0.25,33.28521,True,Remis à la communauté
+COSO-749,COSO,Communauté,True,YIEGOU (TIMBOU),Savanes,Cinkassé,E01102328,Timbou,canton,0.11949,11.02855,0.58959,False,15,41.57042,2023,0.25,33.28521,True,Remis à la communauté
+COSO-750,COSO,Communauté,True,YOABOUANI,Savanes,Cinkassé,E01102328,Timbou,canton,0.11949,11.02855,0.58959,False,15,41.57042,2023,0.25,33.28521,True,Remis à la communauté
+COSO-754,COSO,École,True,DJABDJOARE 2,Savanes,Kpendjal,E02103331,Koundjoaré,canton,0.64447,10.92197,0.80088,True,2,42.2854,2025,1.0,71.1427,False,"Réceptionné, à remettre"
+COSO-756,COSO,Maraîchage,False,GNANLE,Savanes,Kpendjal,E02103331,Koundjoaré,canton,0.64447,10.92197,0.80088,True,3,41.31404,2025,0.75,58.15702,False,"Réceptionné, à remettre"
+COSO-762,COSO,École,True,TOMONLE,Savanes,Kpendjal,E02103331,Koundjoaré,point,0.66915,10.88482,0.88893,True,1,45.66494,2025,1.0,72.83247,False,"Réceptionné, à remettre"
+COSO-770,COSO,Centre communautaire,True,MANDOURI CENTRE,Savanes,Kpendjal,E02103332,Mandouri,point,0.81786,10.8461,0.95146,True,0,64.63739,2024,0.5,57.31869,True,Remis à la communauté
+COSO-783,COSO,Centre communautaire,True,PAPRI-CENTRE,Savanes,Kpendjal-Ouest,E03106337,Papri,canton,0.43456,10.97641,0.5911,False,0,52.99881,2024,0.25,38.9994,True,"Réceptionné, à remettre"
+COSO-792,COSO,Centre communautaire,True,POGNO CENTRE,Savanes,Kpendjal-Ouest,E03106340,Pogno,canton,0.53918,10.93822,0.75334,True,2,45.46169,2024,0.0,22.73085,True,Remis à la communauté
+COSO-802,COSO,Communauté,True,TALGUIMBOUNTE 1,Savanes,Tône,E07113373,Kourientre,canton,0.22944,11.00874,0.72803,False,1,51.15591,2025,0.75,63.07795,True,"Réceptionné, à remettre"
+COSO-818,COSO,École,True,DJANKOGUE,Savanes,Tône,E07116389,Korbongou,canton,0.35152,10.96233,0.53355,False,3,41.76764,2024,0.25,33.38382,True,Remis à la communauté
+COSO-820,COSO,Communauté,True,DJAPIEMBAGOU,Savanes,Tône,E07116389,Korbongou,canton,0.35152,10.96233,0.53355,False,3,41.76764,2025,0.75,58.38382,False,"Réceptionné, à remettre"
+COSO-846,COSO,Centre communautaire,True,NALI ANGOH,Savanes,Oti-Sud,E05108354,Nali,point,0.45365,10.04548,0.70942,False,2,37.75515,2024,0.25,31.37757,True,Remis à la communauté
+COSO-853,COSO,École,True,SIMBO,Savanes,Oti-Sud,E05107349,Tchamonga,canton,0.70344,10.5872,0.95257,True,2,42.85278,2025,1.0,71.42639,True,"Réceptionné, à remettre"
+COSO-856,COSO,Centre communautaire,True,TCHAMONGA CENTRE,Savanes,Oti-Sud,E05107349,Tchamonga,canton,0.70344,10.5872,0.95257,True,2,42.85278,2025,0.5,46.42639,True,Remis à la communauté
+COSO-858,COSO,Maraîchage,False,TOPIENGA,Savanes,Oti-Sud,E05107349,Tchamonga,canton,0.70344,10.5872,0.95257,True,3,41.8958,2025,0.5,45.9479,True,Remis à la communauté
+COSO-859,COSO,Maraîchage,False,KARKOU,Savanes,Oti-Sud,E05107349,Tchamonga,point,0.76934,10.48327,0.94426,True,3,41.77355,2024,0.0,20.88678,True,Remis à la communauté
+COSO-860,COSO,Maraîchage,False,TODJAKOU,Savanes,Oti-Sud,E05107349,Tchamonga,canton,0.70344,10.5872,0.95257,True,3,41.8958,2025,0.25,33.4479,True,Remis à la communauté
+COSO-861,COSO,Maraîchage,False,IBASSANDJA,Savanes,Oti-Sud,E05107349,Tchamonga,point,0.74857,10.48595,0.73388,False,3,38.40722,2024,0.0,19.20361,True,Remis à la communauté
+COSO-862,COSO,Maraîchage,False,KOROKOU,Savanes,Oti-Sud,E05107349,Tchamonga,canton,0.70344,10.5872,0.95257,True,3,41.8958,2025,0.75,58.4479,True,"Réceptionné, à remettre"
+COSO-866,COSO,École,True,SIBIOGUE,Savanes,Tandjoaré,E06112367,Tampialime,canton,-0.0197,10.73701,0.66626,False,2,41.47248,2024,0.5,45.73624,True,Remis à la communauté
+COSO-870,COSO,École,True,KPINKPARBAGOU 1,Savanes,Tandjoaré,E06112367,Tampialime,point,-0.03528,10.76495,0.5473,False,3,37.85885,2024,0.0,18.92942,True,Remis à la communauté
+COSO-874,COSO,Centre communautaire,True,TAMPIALIME CENTRE 2,Savanes,Tandjoaré,E06112367,Tampialime,canton,-0.0197,10.73701,0.66626,False,2,41.47248,2024,0.25,33.23624,True,Remis à la communauté
+COSO-875,COSO,Maraîchage,False,KOULMATIK-MIRE,Savanes,Tandjoaré,E06112367,Tampialime,canton,-0.0197,10.73701,0.66626,False,3,40.42405,2024,0.5,45.21203,True,"Réceptionné, à remettre"
+COSO-876,COSO,Maraîchage,False,KPINKPARBAGOU 2,Savanes,Tandjoaré,E06112367,Tampialime,point,-0.01542,10.75881,0.76456,True,3,42.32157,2024,0.0,21.16079,True,Remis à la communauté
+COSO-877,COSO,Maraîchage,False,PIABRIBAGOU,Savanes,Tandjoaré,E06112367,Tampialime,canton,-0.0197,10.73701,0.66626,False,3,40.42405,2024,0.25,32.71203,True,Remis à la communauté
+COSO-878,COSO,Maraîchage,False,NALONGUE 1,Savanes,Tandjoaré,E06112367,Tampialime,point,-0.00692,10.7308,0.93254,True,3,45.21816,2024,0.0,22.60908,True,Remis à la communauté
+COSO-882,COSO,École,True,FAREO,Savanes,Oti,E04109343,Faré,canton,0.3863,10.16245,0.91918,True,1,45.39527,2024,0.25,35.19763,True,Remis à la communauté
+COSO-884,COSO,École,True,TADERI,Savanes,Oti,E04109343,Faré,canton,0.3863,10.16245,0.91918,True,1,45.39527,2024,0.25,35.19763,True,Remis à la communauté
+COSO-895,COSO,École,True,MAGNA,Savanes,Oti,E04109341,Mango,point,0.45717,10.33842,0.90407,True,7,44.10359,2024,1.0,72.05179,True,"Réceptionné, à remettre"
+COSO-897,COSO,École,True,FOMBORO,Savanes,Oti,E04109341,Mango,point,0.47776,10.35314,0.81459,True,6,42.84616,2024,0.75,58.92308,True,"Réceptionné, à remettre"
+COSO-899,COSO,École,True,DOUANE-EST,Savanes,Oti,E04109341,Mango,point,0.4729,10.33921,0.82064,True,7,42.70294,2024,0.75,58.85147,True,"Réceptionné, à remettre"
+COSO-903,COSO,École,True,DJABOU,Savanes,Oti,E04109341,Mango,point,0.47836,10.36442,0.91053,True,6,44.46628,2024,1.0,72.23314,True,"Réceptionné, à remettre"
+COSO-906,COSO,École,True,BONZOUKOU,Savanes,Oti,E04109341,Mango,canton,0.46004,10.32823,0.96465,True,7,45.06754,2025,0.5,47.53377,True,"Réceptionné, à remettre"
+COSO-907,COSO,Communauté,True,TCHIRI,Savanes,Oti,E04109341,Mango,canton,0.46004,10.32823,0.96465,True,7,45.06754,2026,0.75,60.03377,False,"Réceptionné, à remettre"
+COSO-909,COSO,Centre communautaire,True,GNANGBANDI (MANGO),Savanes,Oti,E04109341,Mango,point,0.43644,10.32394,0.97245,True,5,45.79901,2025,1.0,72.89951,True,"Réceptionné, à remettre"
+COSO-911,COSO,Centre communautaire,True,NAKORKOU,Savanes,Oti,E04109341,Mango,canton,0.46004,10.32823,0.96465,True,7,45.06754,2026,0.75,60.03377,False,"Réceptionné, à remettre"
+COSO-915,COSO,École,True,GNABADJOUANI 2,Savanes,Tône,E07114380,Namaré,point,0.13158,10.96656,0.67864,False,3,45.36521,2024,0.25,35.1826,True,"Réceptionné, à remettre"
+COSO-919,COSO,Centre communautaire,True,KONGO-MOBA,Savanes,Tône,E07114380,Namaré,canton,0.08305,10.98472,0.71024,False,2,47.24063,2024,0.5,48.62032,True,Remis à la communauté
+COSO-922,COSO,Maraîchage,False,TOUONTONGOU,Savanes,Tône,E07114380,Namaré,canton,0.08305,10.98472,0.71024,False,3,46.05881,2024,0.25,35.52941,True,Remis à la communauté
+COSO-923,COSO,Maraîchage,False,KONGO-BOUMBOUNI,Savanes,Tône,E07114380,Namaré,canton,0.08305,10.98472,0.71024,False,3,46.05881,2024,0.25,35.52941,True,Remis à la communauté
+COSO-925,COSO,Maraîchage,False,KONGO-MOSSI,Savanes,Tône,E07114380,Namaré,canton,0.08305,10.98472,0.71024,False,3,46.05881,2024,0.25,35.52941,True,Remis à la communauté
+COSO-927,COSO,Maraîchage,False,YOBRE 1,Savanes,Tône,E07114380,Namaré,canton,0.08305,10.98472,0.71024,False,3,46.05881,2024,0.0,23.02941,True,Remis à la communauté
+COSO-932,COSO,Centre communautaire,True,TONGA 2,Savanes,Cinkassé,E01102326,Biankouri,canton,0.05377,11.03279,0.52691,False,0,49.69621,2024,0.25,37.34811,True,Remis à la communauté
+COSO-933,COSO,Maraîchage,False,KALAO,Savanes,Cinkassé,E01102326,Biankouri,canton,0.05377,11.03279,0.52691,False,1,44.07812,2024,0.0,22.03906,True,Remis à la communauté
+COSO-935,COSO,Maraîchage,False,SAMOMONI,Savanes,Cinkassé,E01102326,Biankouri,canton,0.05377,11.03279,0.52691,False,1,44.07812,2024,0.5,47.03906,True,"Réceptionné, à remettre"
+COSO-942,COSO,École,True,N'KPE 2,Savanes,Oti-Sud,E06108355,Takpamba,canton,0.58095,9.96222,0.76448,True,0,46.53803,2024,0.25,35.76901,True,Remis à la communauté
+COSO-944,COSO,Maraîchage,False,DJIRIDJO,Savanes,Oti-Sud,E06108355,Takpamba,point,0.5215,10.01441,0.84366,True,1,43.19965,2025,0.5,46.59983,True,"Réceptionné, à remettre"
+COSO-945,COSO,Maraîchage,False,GNOLI,Savanes,Oti-Sud,E06108355,Takpamba,canton,0.58095,9.96222,0.76448,True,1,41.80351,2024,0.25,33.40175,True,Remis à la communauté
+COSO-948,COSO,Maraîchage,False,SAPOLI,Savanes,Oti-Sud,E06108355,Takpamba,canton,0.58095,9.96222,0.76448,True,1,41.80351,2024,0.5,45.90175,True,"Réceptionné, à remettre"
+COSO-949,COSO,Maraîchage,False,LENIDO,Savanes,Oti-Sud,E06108355,Takpamba,point,0.59729,9.94664,0.60904,False,1,38.75315,2024,0.25,31.87658,True,Remis à la communauté
+COSO-975,COSO,Maraîchage,False,SAMBROUGUE,Savanes,Tône,E07115383,Tami,point,-0.00541,10.91156,0.83254,True,1,51.38541,2026,0.75,63.19271,False,À réceptionner
+COSO-976,COSO,École,True,POAMONGUE,Savanes,Tône,E07115383,Tami,point,0.06342,10.8533,0.56488,False,3,42.16958,2026,1.0,71.08479,False,"Réceptionné, à remettre"
+COSO-979,COSO,Maraîchage,False,NAGRE,Savanes,Tône,E07115383,Tami,canton,0.02931,10.85948,0.69264,False,4,44.43963,2025,0.75,59.71982,True,"Réceptionné, à remettre"
+COSO-984,COSO,École,True,NAGUEYIEGOU,Savanes,Tône,E07115383,Tami,canton,0.02931,10.85948,0.69264,False,3,45.13528,2025,1.0,72.56764,False,"Réceptionné, à remettre"
+COSO-1004,COSO,Centre communautaire,True,LOTOGOU CENTRE,Savanes,Tône,E07115384,Lotogou,point,0.0253,10.79817,0.60258,False,4,41.52034,2025,0.75,58.26017,True,"Réceptionné, à remettre"
+COSO-1007,COSO,Maraîchage,False,KOUKDAGOU,Savanes,Tône,E07115384,Lotogou,canton,0.03948,10.79635,0.60842,False,4,41.65408,2025,0.5,45.82704,False,"Réceptionné, à remettre"
+COSO-1009,COSO,École,True,BOUTASSOUGOU,Savanes,Tône,E07115384,Lotogou,canton,0.03948,10.79635,0.60842,False,3,42.36369,2025,0.5,46.18185,True,Remis à la communauté
+COSO-1011,COSO,Maraîchage,False,POMONGUE,Savanes,Tône,E07115384,Lotogou,canton,0.03948,10.79635,0.60842,False,4,41.65408,2025,0.75,58.32704,False,"Réceptionné, à remettre"
+COSO-1013,COSO,École,True,DASSOUTE-BAGOU,Savanes,Tône,E07115384,Lotogou,canton,0.03948,10.79635,0.60842,False,3,42.36369,2025,1.0,71.18185,False,"Réceptionné, à remettre"
+COSO-1020,COSO,Maraîchage,False,KPÉKIBONGUE,Savanes,Tandjoaré,E06112368,Mamproug,canton,-0.03546,10.66681,0.51405,False,0,42.65032,2025,0.75,58.82516,False,"Réceptionné, à remettre"
+COSO-1022,COSO,Maraîchage,False,SANDJAK 2,Savanes,Tandjoaré,E06112368,Mamproug,canton,-0.03546,10.66681,0.51405,False,0,42.65032,2025,0.75,58.82516,True,"Réceptionné, à remettre"
+COSO-1024,COSO,Maraîchage,False,NOK-DONG,Savanes,Tandjoaré,E06112368,Mamproug,canton,-0.03546,10.66681,0.51405,False,0,42.65032,2025,0.5,46.32516,False,"Réceptionné, à remettre"
+COSO-1028,COSO,École,True,DJABIENE,Savanes,Tandjoaré,E06111363,Tamongue,canton,0.19221,10.50587,0.82487,True,2,45.89918,2025,0.5,47.94959,True,"Réceptionné, à remettre"
+COSO-1032,COSO,École,True,KOUNDOUNGOU 1,Savanes,Tandjoaré,E06111363,Tamongue,canton,0.19221,10.50587,0.82487,True,2,45.89918,2025,1.0,72.94959,True,"Réceptionné, à remettre"
+COSO-1034,COSO,École,True,WANTAMBONGUE 1,Savanes,Tandjoaré,E06111363,Tamongue,canton,0.19221,10.50587,0.82487,True,2,45.89918,2025,1.0,72.94959,False,"Réceptionné, à remettre"
+COSO-1044,COSO,École,True,SIGUIBAGOU 2,Savanes,Tandjoaré,E06112369,Doukpergou,canton,0.06287,10.64919,0.29745,False,2,30.25969,2025,0.75,52.62984,True,"Réceptionné, à remettre"
+COSO-1046,COSO,École,True,LARSIOK,Savanes,Tandjoaré,E06112369,Doukpergou,canton,0.06287,10.64919,0.29745,False,2,30.25969,2025,1.0,65.12984,False,"Réceptionné, à remettre"
+COSO-1050,COSO,Maraîchage,False,MAGNA BAS,Savanes,Tandjoaré,E06112369,Doukpergou,point,0.09086,10.6417,0.45124,False,2,34.76931,2026,0.75,54.88465,False,À réceptionner
+COSO-1057,COSO,École,True,SANPEDIGBENDE 2,Savanes,Tône,E07114381,Naki-Ouest,canton,0.06441,10.92619,0.7147,False,0,56.44878,2025,0.5,53.22439,True,Remis à la communauté
+COSO-1065,COSO,Maraîchage,False,KPATCHIANGBANE 1,Savanes,Tône,E07114381,Naki-Ouest,point,-0.00347,10.95345,0.85187,True,1,53.75521,2025,0.75,64.3776,False,"Réceptionné, à remettre"
+COSO-1066,COSO,Maraîchage,False,NASSIEGOU,Savanes,Tône,E07114381,Naki-Ouest,canton,0.06441,10.92619,0.7147,False,1,50.69947,2025,0.5,50.34973,False,"Réceptionné, à remettre"
+COSO-1067,COSO,Maraîchage,False,BASSOUDOUGOU,Savanes,Tône,E07114381,Naki-Ouest,point,0.0246,10.94224,0.5982,False,1,47.77986,2025,0.75,61.38993,False,"Réceptionné, à remettre"
+COSO-1068,COSO,Maraîchage,False,KPIMONE,Savanes,Tône,E07114381,Naki-Ouest,canton,0.06441,10.92619,0.7147,False,1,50.69947,2025,0.5,50.34973,False,"Réceptionné, à remettre"
+COSO-1069,COSO,Maraîchage,False,FALNAGUE 1,Savanes,Tône,E07114381,Naki-Ouest,canton,0.06441,10.92619,0.7147,False,1,50.69947,2025,0.75,62.84973,False,"Réceptionné, à remettre"
+COSO-1070,COSO,Maraîchage,False,NAKORGOU,Savanes,Tône,E07114381,Naki-Ouest,point,0.06825,10.93357,0.6328,False,1,48.68389,2025,0.5,49.34195,False,"Réceptionné, à remettre"
+COSO-1071,COSO,Maraîchage,False,KARIATA,Savanes,Tône,E07114381,Naki-Ouest,point,0.06166,10.89385,0.8174,True,4,48.63541,2025,0.5,49.31771,False,"Réceptionné, à remettre"
+COSO-1072,COSO,Maraîchage,False,NAKPALI 2,Savanes,Tône,E07114381,Naki-Ouest,canton,0.06441,10.92619,0.7147,False,1,50.69947,2025,0.5,50.34973,False,"Réceptionné, à remettre"
+COSO-1073,COSO,Maraîchage,False,TCHANDANA,Savanes,Tône,E07114381,Naki-Ouest,point,0.11905,10.93459,0.83754,True,2,51.09108,2025,0.5,50.54554,False,"Réceptionné, à remettre"
+COSO-1076,COSO,École,True,KEREKETE,Savanes,Oti,E04110347,Galangashie,point,0.20937,10.48332,0.97159,True,3,43.51748,2025,1.0,71.75874,False,"Réceptionné, à remettre"
+COSO-1080,COSO,École,True,TAMBINAMONE,Savanes,Oti,E04110347,Galangashie,canton,0.32345,10.47473,0.89886,True,4,41.77274,2025,1.0,70.88637,False,"Réceptionné, à remettre"
+COSO-1082,COSO,École,True,KOUWAKOU,Savanes,Oti,E04110347,Galangashie,canton,0.32345,10.47473,0.89886,True,4,41.77274,2026,1.0,70.88637,False,"Réceptionné, à remettre"
+COSO-1087,COSO,Centre communautaire,True,KPANDJINI,Savanes,Oti,E04110347,Galangashie,point,0.32996,10.53486,0.94276,True,3,43.08274,2025,1.0,71.54137,False,"Réceptionné, à remettre"
+COSO-1093,COSO,École,True,NABILE,Savanes,Oti-Sud,E05107351,Gando,canton,0.82091,10.27527,0.74635,False,6,38.30394,2025,0.75,56.65197,False,"Réceptionné, à remettre"
+COSO-1101,COSO,École,True,NADJANKARKOU,Savanes,Oti-Sud,E05107351,Gando,canton,0.82091,10.27527,0.74635,False,6,38.30394,2025,0.75,56.65197,False,"Réceptionné, à remettre"
+COSO-1104,COSO,École,True,SAKOU,Savanes,Oti-Sud,E05107351,Gando,canton,0.82091,10.27527,0.74635,False,6,38.30394,2025,1.0,69.15197,False,"Réceptionné, à remettre"
+COSO-1109,COSO,École,True,DJEBOURI,Savanes,Oti-Sud,E05107351,Gando,canton,0.82091,10.27527,0.74635,False,6,38.30394,2025,1.0,69.15197,False,"Réceptionné, à remettre"
+COSO-1112,COSO,École,True,DJE-DJABOU,Savanes,Oti-Sud,E05107351,Gando,point,0.72208,10.31793,0.69411,False,6,37.38864,2025,0.0,18.69432,True,Remis à la communauté
+COSO-1115,COSO,Maraîchage,False,WOGOU/VILLAGE,Savanes,Oti-Sud,E05107351,Gando,canton,0.82091,10.27527,0.74635,False,7,38.07706,2026,0.5,44.03853,False,"Réceptionné, à remettre"
+COSO-1116,COSO,Maraîchage,False,GBATENI,Savanes,Oti-Sud,E05107351,Gando,point,0.74331,10.25401,0.73936,False,6,38.18393,2025,0.5,44.09196,False,"Réceptionné, à remettre"
+COSO-1117,COSO,Maraîchage,False,NAKPATI,Savanes,Oti-Sud,E05107351,Gando,point,0.81836,10.34977,0.62761,False,6,36.15427,2026,0.75,55.57714,False,"Réceptionné, à remettre"
+COSO-1120,COSO,École,True,FIEGOU,Savanes,Oti-Sud,E05107350,Mogou,canton,0.67195,10.40962,0.85136,True,4,39.26564,2025,1.0,69.63282,False,"Réceptionné, à remettre"
+COSO-1122,COSO,École,True,TONTONDI,Savanes,Oti-Sud,E05107350,Mogou,canton,0.67195,10.40962,0.85136,True,4,39.26564,2026,0.75,57.13282,False,À réceptionner
+COSO-1129,COSO,École,True,BAKANOU,Savanes,Oti-Sud,E05107350,Mogou,canton,0.67195,10.40962,0.85136,True,4,39.26564,2026,1.0,69.63282,False,À réceptionner
+COSO-1136,COSO,Maraîchage,False,NATCHITONI,Savanes,Oti-Sud,E05107350,Mogou,canton,0.67195,10.40962,0.85136,True,5,38.85553,2025,0.5,44.42776,False,"Réceptionné, à remettre"
+COSO-1137,COSO,Maraîchage,False,TCHANKPERE,Savanes,Oti-Sud,E05107350,Mogou,canton,0.67195,10.40962,0.85136,True,5,38.85553,2026,0.75,56.92776,False,À réceptionner
+COSO-1138,COSO,Maraîchage,False,NAMOUMALE,Savanes,Oti-Sud,E05107350,Mogou,canton,0.67195,10.40962,0.85136,True,5,38.85553,2025,0.5,44.42776,False,"Réceptionné, à remettre"
+COSO-1139,COSO,Maraîchage,False,KPENTCHANI,Savanes,Oti-Sud,E05107350,Mogou,canton,0.67195,10.40962,0.85136,True,5,38.85553,2025,0.5,44.42776,False,"Réceptionné, à remettre"
+COSO-1140,COSO,Maraîchage,False,TCHINTCHEREGA,Savanes,Oti-Sud,E05107350,Mogou,canton,0.67195,10.40962,0.85136,True,5,38.85553,2025,0.5,44.42776,False,"Réceptionné, à remettre"
+COSO-1144,COSO,Centre communautaire,True,MOGOU CENTRE,Savanes,Oti-Sud,E05107350,Mogou,canton,0.67195,10.40962,0.85136,True,4,39.26564,2025,0.75,57.13282,False,"Réceptionné, à remettre"
+COSO-1145,COSO,Communauté,True,BOMWAÏ,Kara,Binah,D03088270,Kétao,canton,1.3145,9.64543,0.6123,False,6,42.01115,2023,0.0,21.00557,True,Remis à la communauté
+COSO-1146,COSO,Communauté,True,BOMWAÏ,Kara,Binah,D03088270,Kétao,canton,1.3145,9.64543,0.6123,False,6,42.01115,2023,0.25,33.50557,True,Remis à la communauté
+COSO-1345,COSO,Marché,True,POISSONGUI 1,Savanes,Tône,E07113372,Poissongui,canton,0.21858,11.05076,0.52482,False,0,48.42297,2026,1.0,74.21149,False,"Réceptionné, à remettre"
+COSO-1369,COSO,Marché,True,POGNO CENTRE,Savanes,Kpendjal-Ouest,E03106340,Pogno,canton,0.53918,10.93822,0.75334,True,2,45.46169,2026,1.0,72.73085,False,"Réceptionné, à remettre"
+COSO-1407,COSO,Marché,True,NALI CENTRE,Savanes,Oti-Sud,E05108354,Nali,canton,0.46054,10.02208,0.89631,True,2,40.81579,2025,1.0,70.4079,False,À réceptionner
+COSO-1423,COSO,Marché,True,TCHANKOUNKOUNKONG,Savanes,Tône,E07114380,Namaré,canton,0.08305,10.98472,0.71024,False,2,47.24063,2025,1.0,73.62032,False,À réceptionner
+COSO-1443,COSO,Marché,True,TAMI-CENTRE,Savanes,Tône,E07115383,Tami,point,0.04058,10.85808,0.67682,False,3,44.7891,2025,1.0,72.39455,False,À réceptionner
+COSO-1452,COSO,Marché,True,WARKAMBOU CENTRE 1,Savanes,Tône,E07115385,Warkambou,point,-0.01328,10.80423,0.61416,False,2,43.67983,2025,1.0,71.83991,False,À réceptionner
+COSO-1493,COSO,Marché,True,GALANGASHIE CENTRE,Savanes,Oti,E04110347,Galangashie,canton,0.32345,10.47473,0.89886,True,4,41.77274,2025,1.0,70.88637,False,"Réceptionné, à remettre"
+COSO-1496,COSO,Centre communautaire,True,SANGOU CENTRE,Savanes,Tandjoaré,E06112370,Sangou,canton,0.05072,10.59684,0.3859,False,0,42.89338,2025,0.75,58.94669,False,"Réceptionné, à remettre"
+COSO-1497,COSO,Centre communautaire,True,KOURIENTRE CENTRE,Savanes,Tône,E07113373,Kourientre,canton,0.22944,11.00874,0.72803,False,1,51.15591,2025,1.0,75.57795,False,"Réceptionné, à remettre"
+COSO-1498,COSO,Centre communautaire,True,KORBONGOU CENTRE,Savanes,Tône,E07116389,Korbongou,canton,0.35152,10.96233,0.53355,False,3,41.76764,2025,1.0,70.88382,False,"Réceptionné, à remettre"
+COSO-1499,COSO,École,True,GBETI,Savanes,Oti-Sud,E05107350,Mogou,canton,0.67195,10.40962,0.85136,True,4,39.26564,2025,1.0,69.63282,False,"Réceptionné, à remettre"
+COSO-1506,COSO,Maraîchage,False,TAMBATE,Savanes,Kpendjal,E02103331,Koundjoaré,point,0.64414,10.9353,0.76406,True,1,43.41785,2026,1.0,71.70892,False,"Réceptionné, à remettre"
+COSO-1510,COSO,Communauté,True,KASSOU 1,Savanes,Cinkassé,E01101324,Boadé,canton,0.04811,11.09044,0.51469,False,29,40.26202,2025,0.75,57.63101,False,À réceptionner
+COSO-1511,COSO,Maraîchage,False,SAFOBE 2,Savanes,Cinkassé,E01102329,Sam-Naba,canton,0.12991,11.0631,0.46231,False,2,38.88176,2025,0.5,44.44088,False,"Réceptionné, à remettre"
+COSO-1512,COSO,Communauté,True,SANLOAGA,Savanes,Kpendjal,E02103331,Koundjoaré,point,0.78644,10.96893,0.91873,True,1,46.1695,2026,0.5,48.08475,False,À réceptionner
+COSO-1514,COSO,École,True,TOULEBA,Savanes,Oti-Sud,E05108354,Nali,canton,0.46054,10.02208,0.89631,True,2,40.81579,2024,0.25,32.9079,True,Remis à la communauté
+COSO-1519,COSO,Communauté,True,PATKONE TOMONG,Savanes,Tandjoaré,E06112369,Doukpergou,point,0.03936,10.6048,0.42312,False,2,34.03144,2026,0.5,42.01572,False,"Réceptionné, à remettre"
+COSO-1522,COSO,École,True,TCHANGUI,Savanes,Tône,E07115384,Lotogou,canton,0.03948,10.79635,0.60842,False,3,42.36369,2025,1.0,71.18185,True,"Réceptionné, à remettre"
+COSO-1524,COSO,Communauté,True,TIDONTE CENTRE,Savanes,Tône,E07116388,Sanfatoute,canton,0.30534,11.01699,0.49225,False,0,46.34183,2026,0.5,48.17091,False,"Réceptionné, à remettre"
+COSO-1525,COSO,Communauté,True,NATCHARE,Savanes,Tône,E07115383,Tami,point,0.03119,10.8657,0.68525,False,3,44.97427,2025,1.0,72.48714,False,"Réceptionné, à remettre"
+COSO-1529,COSO,École,True,DAKPALI 1,Savanes,Oti-Sud,E05107349,Tchamonga,canton,0.70344,10.5872,0.95257,True,2,42.85278,2025,0.75,58.92639,False,"Réceptionné, à remettre"
+COSO-1538,COSO,Marché,True,KABOLI,Centrale,Tchamba,C04075233,Kaboli,point,1.57505,8.74637,0.27081,False,2,29.23988,2026,1.0,64.61994,False,"Réceptionné, à remettre"
+COSO-1571,COSO,Communauté,True,ZOLALE,Savanes,Cinkassé,E01101324,Boadé,point,0.02955,11.09391,0.53493,False,24,40.89715,2026,0.75,57.94857,False,Remis à la communauté
+COSO-1639,COSO,Communauté,True,EDOGA 2,Savanes,Kpendjal-Ouest,E03106340,Pogno,canton,0.53918,10.93822,0.75334,True,2,45.46169,2026,1.0,72.73085,False,"Réceptionné, à remettre"
+COSO-1665,COSO,Communauté,True,DJOULE-TCHAMONGA,Savanes,Oti-Sud,E05107351,Gando,canton,0.82091,10.27527,0.74635,False,6,38.30394,2026,1.0,69.15197,False,"Réceptionné, à remettre"
+COSO-1673,COSO,Communauté,True,N'GAMBI,Savanes,Oti-Sud,E05107351,Gando,canton,0.82091,10.27527,0.74635,False,6,38.30394,2026,1.0,69.15197,False,"Réceptionné, à remettre"
+COSO-1687,COSO,Communauté,True,NASSIKOU,Savanes,Oti-Sud,E05107348,Sagbiebou,canton,0.64228,10.26869,0.82888,True,1,43.714,2026,1.0,71.857,False,"Réceptionné, à remettre"
+COSO-1692,COSO,Communauté,True,TIEPAH,Savanes,Oti-Sud,E05107348,Sagbiebou,canton,0.64228,10.26869,0.82888,True,1,43.714,2026,1.0,71.857,False,"Réceptionné, à remettre"
+COSO-1827,COSO,Marché,True,KORBONGOU CENTRE,Savanes,Tône,E07116389,Korbongou,canton,0.35152,10.96233,0.53355,False,3,41.76764,2025,1.0,70.88382,False,À réceptionner
+COSO-1966,COSO,Maraîchage,False,BONDANTCHALE (SAM-NABA),Savanes,Cinkassé,E01102329,Sam-Naba,canton,0.12991,11.0631,0.46231,False,2,38.88176,2025,1.0,69.44088,False,À réceptionner
+COSO-1967,COSO,Maraîchage,False,SALAMOU,Savanes,Cinkassé,E01102329,Sam-Naba,canton,0.12991,11.0631,0.46231,False,2,38.88176,2025,1.0,69.44088,False,À réceptionner
+COSO-1968,COSO,Maraîchage,False,YANGBONGBONGUE,Savanes,Cinkassé,E01102329,Sam-Naba,canton,0.12991,11.0631,0.46231,False,2,38.88176,2025,1.0,69.44088,False,À réceptionner
+COSO-1969,COSO,Maraîchage,False,TINTARGUINE 2,Savanes,Cinkassé,E01102329,Sam-Naba,canton,0.12991,11.0631,0.46231,False,2,38.88176,2025,1.0,69.44088,False,À réceptionner
+COSO-1970,COSO,Maraîchage,False,TINTARGUINE 1,Savanes,Cinkassé,E01102329,Sam-Naba,canton,0.12991,11.0631,0.46231,False,2,38.88176,2025,1.0,69.44088,False,À réceptionner

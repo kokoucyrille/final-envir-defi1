@@ -1,0 +1,138 @@
+/* Cotes relevées sur le modèle (écran de 1552 px) : en-tête 77 px, colonnes 371 / 624 / 498, écart 14 px,
+   indicateurs 106 px, graphiques 373 px et 352 px, carte 731 px. */
+@import url("https://fonts.googleapis.com/css2?family=Questrial&display=swap");
+:root { --police: "Century Gothic", CenturyGothic, AppleGothic, Questrial, sans-serif; --encre: #1A202C; --encre2: #4A5568;
+  --sarcelle: #005566; --ombre: 0 2px 4px rgba(0,0,0,.075); }
+.stApp { background: #F4F6F9; }
+.stApp, .stApp button, .stApp input, .stApp label, .stApp p, .stApp h1, .stApp h2, [data-baseweb] { font-family: var(--police); }
+[data-testid="stSkillsNudge"], [data-testid="stHeader"], [data-testid="stToolbar"], [data-testid="stDecoration"] { display: none; }
+[data-testid="stMainBlockContainer"] { padding: 8px 21px 15px 10px; max-width: 1700px; }
+[data-testid="stMainBlockContainer"] > [data-testid="stVerticalBlock"] { gap: 27px; }
+[data-testid="stHorizontalBlock"] { gap: 14px; }
+[data-testid="stColumn"] > [data-testid="stVerticalBlock"] { gap: 6px; }
+
+/* Cartes */
+.st-key-entete, .st-key-kpis, .st-key-tableau, .st-key-diagnostic, .st-key-population, .st-key-carte {
+  background: #fff; border-radius: 16px; box-shadow: var(--ombre); box-sizing: border-box; overflow: hidden; flex: none !important; }
+[data-testid="stLayoutWrapper"]:has(> .st-key-entete), [data-testid="stColumn"] [data-testid="stLayoutWrapper"] { flex: none; }
+.st-key-entete { height: 77px; padding: 0 5px 0 8px; flex-wrap: nowrap; }
+.st-key-entete h1 { margin: 0; padding: 0; font-size: 26px; line-height: 1.25; font-weight: 700; color: var(--encre); }
+.st-key-entete p { margin: 2px 0 0; font-size: 18px; line-height: 1.3; color: var(--encre2); }
+.stApp h2 { margin: 0; padding: 0; font-size: 19px; line-height: 1.3; font-weight: 700; color: var(--encre); }
+
+/* Boutons */
+.st-key-btn_details button { background: var(--sarcelle); border-color: var(--sarcelle); color: #fff; height: 45px; padding: 0 18px; border-radius: 8px; }
+.st-key-btn_details button:hover { background: #003F4C; border-color: #003F4C; }
+.stApp .st-key-btn_details button p { color: #fff; font-size: 18px; font-weight: 700; }
+
+/* Indicateurs */
+.st-key-kpis { height: 483px; padding: 9px; }
+.kpi { height: 106px; margin-bottom: 10px; border-radius: 16px; padding: 0 17px 0 19px; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  box-shadow: var(--ombre); box-sizing: border-box; font-family: var(--police); }
+.kpi:last-child { margin-bottom: 0; }
+.kpi b { display: block; font-size: 22px; line-height: 1.25; color: var(--encre); }
+.kpi span { display: block; font-size: 15.5px; line-height: 1.3; color: var(--encre); }
+.kpi i { font-family: "Material Symbols Rounded"; font-style: normal; font-size: 32px; line-height: 1; color: var(--sarcelle); font-feature-settings: "liga"; white-space: nowrap; }
+.kpi.bleu { background: #DBEAFE; } .kpi.vert { background: #D4F0EE; } .kpi.jaune { background: #F3DD7B; } .kpi.peche { background: #FFE5D0; }
+
+/* Tableau */
+.st-key-tableau { height: 242px; padding: 9px 10px 10px; gap: 8px; }
+.st-key-tableau_tete { flex-wrap: nowrap; }
+.st-key-tableau_tete h2 { font-size: 17px; }
+
+/* Graphiques */
+.st-key-diagnostic { height: 373px; padding: 6px 12px 8px; gap: 2px; }
+.st-key-population { height: 352px; padding: 6px 12px 6px; gap: 2px; }
+.st-key-diagnostic_tete, .st-key-population_tete { flex-wrap: nowrap; min-height: 40px; }
+.sous { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin: 0; font-size: 13px; color: var(--encre2); }
+.stApp .vide { margin: 110px 0 0; text-align: center; font-size: 14px; color: var(--encre2); }
+:is([class*="st-key-onglet_"], .st-key-action) button { border: 0; border-radius: 6px 6px 0 0; background: transparent; min-height: 34px; padding: 0 10px; }
+.stApp :is([class*="st-key-onglet_"], .st-key-action) button p { font-size: 14.5px; color: var(--encre); }
+.stApp :is([class*="st-key-onglet_"], .st-key-action) button[aria-checked="true"], .stApp :is([class*="st-key-onglet_"], .st-key-action) button[aria-checked="true"]:hover { background: #BBF7D0; }
+.stApp :is([class*="st-key-onglet_"], .st-key-action) button[aria-checked="true"] p { font-weight: 700; }
+
+/* Carte et panneaux superposés */
+.st-key-carte { height: 731px; padding: 9px 12px 12px; gap: 12px; position: relative; }
+.st-key-carte_boutons button { height: 41px; border-radius: 5px; background: #F8F9FA; border-color: #DEE2E6; padding: 0 16px; }
+.st-key-carte_boutons button p { font-size: 15.5px; color: var(--encre2); }
+.st-key-btn_controles button { background: #E9ECEF; }
+[data-testid="stLayoutWrapper"]:has(> .st-key-fond), [data-testid="stLayoutWrapper"]:has(> .st-key-controles) { display: contents; }
+.st-key-fond, .st-key-controles { position: absolute !important; z-index: 5; background: rgba(255,255,255,.94); border-radius: 6px; box-shadow: 0 1px 6px rgba(0,0,0,.25); }
+.st-key-fond { top: 70px; right: 20px; width: 118px !important; padding: 8px 8px 10px; gap: 4px; }
+.st-key-fond label p { font-size: 13px; font-weight: 700; }
+.st-key-controles { left: 12px; bottom: 12px; width: 194px !important; padding: 10px 14px 14px; gap: 6px; }
+.st-key-controles label { min-height: 0; margin-bottom: 2px; } .st-key-controles label p { font-size: 14.5px; font-weight: 700; color: var(--encre2); }
+.st-key-controles .react-aria-ComboBox > div { min-height: 30px; height: 30px; border-radius: 3px; background: #fff; border: 1px solid #767676; }
+.st-key-controles input { font-size: 13.5px; padding: 0 0 0 8px; height: 28px; min-height: 0; }
+.st-key-g_carte .modebar { left: 6px !important; right: auto !important; top: 6px !important; }
+.st-key-g_carte .modebar-group { height: auto !important; display: flex !important; flex-direction: column; padding: 0 !important; background: #fff !important; border: 1px solid #bbb; border-radius: 4px; }
+.st-key-g_carte .modebar-btn { height: auto !important; line-height: 1 !important; padding: 7px !important; font-size: 18px !important; }
+.st-key-g_carte .modebar-btn path { fill: #333 !important; }
+
+@media (max-width: 1500px) { .stApp h2 { font-size: 16px; } .st-key-tableau_tete h2 { font-size: 14.5px; } }
+
+/* Écrans étroits : hauteurs libres, une colonne */
+@media (max-width: 1180px) {
+  [data-testid="stHorizontalBlock"] { flex-wrap: wrap; }
+  [data-testid="stColumn"] { min-width: 100%; }
+  .st-key-entete, .st-key-kpis { height: auto; padding-top: 10px; padding-bottom: 10px; }
+}
+
+/* Fenêtre « Détails » : résultats clés */
+.resultats { margin-top: 8px; font-family: var(--police); color: var(--encre); }
+.resultats > div { display: grid; grid-template-columns: 130px 1fr; gap: 18px; align-items: center; padding: 13px 0; border-top: 1px solid #E2E8F0; }
+.resultats b { font-size: 25px; line-height: 1.2; color: var(--sarcelle); }
+.stApp .resultats p, .resultats p { margin: 0; font-size: 14.5px; line-height: 1.45; color: var(--encre2); }
+.resultats strong { display: block; font-size: 15.5px; color: var(--encre); }
+
+/* ── Chargement ─────────────────────────────────────────────────────────────── */
+/* 1. Écran d'accueil : effacé quand la carte existe, au plus tard après 10 s */
+[data-testid="stLayoutWrapper"]:has(> .st-key-accueil) { position: absolute; width: 0; height: 0; }
+.accueil { position: fixed; inset: 0; z-index: 999999; display: flex; flex-direction: column; align-items: center; justify-content: center; overflow: hidden;
+  background: linear-gradient(#fff, #E6F2F7); font-family: var(--police); color: var(--encre); text-align: center; padding: 0 20px 12vh;
+  transition: opacity .5s ease .35s, visibility 0s linear .85s; animation: accueil-fin .5s ease 10s forwards; }
+.stApp:has(.st-key-g_carte .maplibregl-canvas) .accueil { opacity: 0; visibility: hidden; pointer-events: none; }
+.accueil strong { font-size: 28px; line-height: 1.25; margin-top: 34px; }
+.accueil span { font-size: 16px; color: var(--encre2); margin-top: 8px; }
+.accueil-logo { position: relative; width: 132px; height: 132px; display: grid; place-items: center; }
+.accueil-logo img { position: relative; width: 116px; height: 116px; object-fit: contain; animation: flotter 2.4s ease-in-out infinite; }
+.accueil-logo i { position: absolute; inset: 0; border: 2px solid #1F9BB5; border-radius: 50%; opacity: 0; animation: onde 2.4s ease-out infinite; }
+.accueil-logo i:nth-child(2) { animation-delay: .8s; } .accueil-logo i:nth-child(3) { animation-delay: 1.6s; }
+.accueil-barre { position: relative; width: 220px; height: 5px; margin-top: 24px; border-radius: 3px; background: #CFE3EA; overflow: hidden; }
+.accueil-barre i { position: absolute; inset: 0; width: 40%; border-radius: 3px; background: var(--sarcelle); animation: glisser 1.3s ease-in-out infinite; }
+.accueil-eau { position: absolute; left: 0; right: 0; bottom: 0; height: 24vh; animation: monter 3s ease-out both; }
+.accueil-eau i { position: absolute; inset: 0 -600px 0 0; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='400' preserveAspectRatio='none'%3E%3Cpath d='M0 24C100 0 200 0 300 24S500 48 600 24V400H0Z' fill='%231F9BB5'/%3E%3C/svg%3E") repeat-x 0 0; opacity: .3; animation: vague 6s linear infinite; }
+.accueil-eau i:last-child { top: 18px; opacity: .55; animation-duration: 4s; animation-direction: reverse; }
+
+/* 2. Graphiques : silhouette pendant l'attente, puis entrée en douceur */
+[data-testid="stSkeleton"], .stPlotlyChart:not(:has(.js-plotly-plot)) { border-radius: 10px; animation: reflet 1.3s linear infinite;
+  background: linear-gradient(100deg, #EAF1F4 35%, #F8FBFC 50%, #EAF1F4 65%) 0 0 / 200% 100% !important; }
+.stApp:has(.accueil) :is([data-testid="stSkeleton"], .stPlotlyChart) { animation: none; }   /* caché sous l'accueil : inutile de l'animer */
+.accueil-logo :is(i, img), .accueil-barre i, .accueil-eau i { will-change: transform; }
+.js-plotly-plot { animation: entrer .5s ease-out backwards; }
+.st-key-g_carte .js-plotly-plot { animation-name: apparaitre; }
+.stApp:has(.accueil) .js-plotly-plot { animation-delay: .5s; }
+
+/* 3. Changement de filtre : barre en haut de page, goutte sur les graphiques en cours de calcul */
+.stApp[data-test-script-state="running"]::before { content: ""; position: fixed; z-index: 99999; top: 0; left: 0; width: 35%; height: 4px; border-radius: 0 3px 3px 0;
+  background: linear-gradient(90deg, transparent, #1F9BB5, var(--sarcelle)); animation: balayer 1s ease-in-out .1s infinite backwards; }
+.stElementContainer[class*="st-key-g_"] { position: relative; }
+.stElementContainer[class*="st-key-g_"][data-stale="true"]::before { content: ""; position: absolute; inset: 0; z-index: 8; border-radius: 10px; background: rgba(255,255,255,.7); animation: apparaitre .2s ease .1s backwards; }
+.stElementContainer[class*="st-key-g_"][data-stale="true"]::after { content: ""; position: absolute; z-index: 9; top: calc(50% - 15px); left: calc(50% - 15px); width: 30px; height: 30px; box-sizing: border-box;
+  background: var(--sarcelle); border-radius: 0 50% 50% 50%; animation: apparaitre .2s ease .1s backwards, goutte .8s ease-in-out infinite alternate; }
+
+@keyframes accueil-fin { to { opacity: 0; visibility: hidden; } }
+@keyframes flotter { 50% { transform: translateY(-6px); } }
+@keyframes onde { 0% { transform: scale(.85); opacity: .7; } 100% { transform: scale(1.9); opacity: 0; } }
+@keyframes glisser { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+@keyframes monter { from { transform: translateY(75%); } }
+@keyframes vague { to { transform: translateX(-600px); } }
+@keyframes reflet { from { background-position: 100% 0; } to { background-position: -100% 0; } }
+@keyframes entrer { from { opacity: 0; transform: translateY(10px); } }
+@keyframes apparaitre { from { opacity: 0; } }
+@keyframes balayer { from { transform: translateX(-100%); } to { transform: translateX(290%); } }
+@keyframes goutte { from { transform: translateY(-5px) rotate(45deg); } to { transform: translateY(5px) rotate(45deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .accueil *, [data-testid="stSkeleton"], .stPlotlyChart, .js-plotly-plot, .stApp::before, .stElementContainer::before, .stElementContainer::after { animation: none !important; }
+  .stElementContainer[class*="st-key-g_"][data-stale="true"]::after { transform: rotate(45deg); }
+}

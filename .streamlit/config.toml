@@ -1,0 +1,16 @@
+[theme]
+base = "light"
+primaryColor = "#005566"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F5F9"
+textColor = "#1A202C"
+font = "'Century Gothic', CenturyGothic, AppleGothic, Questrial, sans-serif"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+showEmailPrompt = false
+
+[client]
+toolbarMode = "viewer"
